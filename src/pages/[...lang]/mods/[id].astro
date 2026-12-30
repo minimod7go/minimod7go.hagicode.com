@@ -1,0 +1,45 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import { getMods } from '../../../lib/mods';
+import { GAMES, localePaths, UI, workshopUrl, type Locale } from '../../../lib/site';
+import type { CollectionEntry } from 'astro:content';
+
+export async function getStaticPaths() {
+  const mods = await getMods();
+  return localePaths().flatMap((path) =>
+    mods.map((mod) => ({ params: { ...path.params, id: mod.id }, props: { ...path.props, mod } })),
+  );
+}
+
+const { locale, mod } = Astro.props as { locale: Locale; mod: CollectionEntry<'mods'> };
+const ui = UI[locale];
+const { data } = mod;
+---
+
+<Base locale={locale} page={`mods/${mod.id}/`} title={data[locale].title} description={data[locale].summary}>
+  <div class="grid gap-8 md:grid-cols-2">
+    <Image src={data.preview} alt="" width={800} loading="eager" class="w-full rounded-lg border border-line" />
+    <div>
+      <p class="text-sm text-muted">{GAMES[data.game][locale]}</p>
+      <h1 class="mt-1 text-3xl font-black">{data[locale].title}</h1>
+      <p class="mt-4 text-lg">{data[locale].summary}</p>
+      <p class="mt-4 text-sm text-muted">
+        {ui.published} <time datetime={data.publishedAt.toISOString()}>{data.publishedAt.toISOString().slice(0, 10)}</time>
+      </p>
+      <a href={workshopUrl(data.workshopId)} class="mt-6 inline-block rounded-md bg-sun px-5 py-3 font-bold text-ink">
+        {ui.subscribe}
+      </a>
+    </div>
+  </div>
+  {data.screenshots.length > 0 && (
+    <section class="mt-12">
+      <h2 class="mb-4 text-2xl font-bold">{ui.screenshots}</h2>
+      <div class="grid gap-4 sm:grid-cols-2">
+        {data.screenshots.map((shot) => (
+          <Image src={shot} alt={`${data[locale].title} · ${ui.screenshots}`} width={800} class="w-full rounded-lg border border-line" />
+        ))}
+      </div>
+    </section>
+  )}
+</Base>

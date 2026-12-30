@@ -1,0 +1,18 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629719",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "电话按键音",
+    "summary": "给店里电话的数字键换上十套按键音。默认是传统电话的“每个键不同的双音”，另外九套来自不同年代和场景，从旋转拨号盘到星舰通讯。在 Mod 设置里选一套就行。"
+  },
+  "en": {
+    "title": "Phone Tones - Ten Keypad Sounds for the Shop Phone",
+    "summary": "Ten sound sets for the shop phone's number keys. The default is the classic touch-tone phone, where every key has its own pair of tones; nine more come from other eras and places, from a rotary dial to a starship comm. Pick one in the mod settings."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-phonetones/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-phonetones/01-phone-keypad.png",
+    "../../assets/mods/hagicode-stonlen7-phonetones/02-dialing.png"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629592",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "模组名本地化",
+    "summary": "模组列表里全是看不懂的名字？模组名本地化让每个模组的名字都显示成你正在使用的语言。在游戏里换一种语言，整个列表立刻跟着变，创意工坊的模组也一样。"
+  },
+  "en": {
+    "title": "Mod Name Localizer",
+    "summary": "Is your mod list full of names you cannot read? Mod Name Localizer shows every mod's name in the language you play in. Pick a language in the game and the whole list changes at once, Workshop mods included."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-modnamelocalizer/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-modnamelocalizer/01-english-list.png",
+    "../../assets/mods/hagicode-stonlen7-modnamelocalizer/02-chinese-list.png",
+    "../../assets/mods/hagicode-stonlen7-modnamelocalizer/03-russian-list.png"
+  ]
+}

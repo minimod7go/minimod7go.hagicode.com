@@ -1,0 +1,17 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629537",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "键盘打电话",
+    "summary": "用键盘给店里的电话拨号。电话打开时，字母上方的数字行会替你按下电话上的按键。"
+  },
+  "en": {
+    "title": "Keyboard Dial",
+    "summary": "Dial the shop phone with your keyboard. While the phone is open, the number row presses the phone's buttons for you."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-keyboarddial/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-keyboarddial/keyboard-dial-01-dialing.png"
+  ]
+}

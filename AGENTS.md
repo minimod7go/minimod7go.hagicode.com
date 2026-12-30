@@ -1,0 +1,27 @@
+# AGENTS.md
+
+给 agent 看的指南。面向人的说明见 [README.md](README.md)。
+
+## 仓库是什么
+
+minimod7go.hagicode.com 的 Astro 静态站点。**公开仓库**：不要提交密钥、私有仓库的代码或内部资料。
+
+## 命令
+
+```bash
+pnpm run verify            # 提交前必跑
+pnpm run check:registry    # 锁文件和配置里不能有私有镜像地址
+pnpm run sync:mods <模组仓库目录>...
+```
+
+## 目录
+
+- `src/pages/[...lang]/`：页面，每个页面生成中英两份。
+- `src/lib/site.ts`：界面文字、游戏名称、路径函数。新增文字要同时写 `zh` 和 `en`。
+- `src/content/mods/`、`src/assets/mods/`：`scripts/sync-mods.mjs` 生成，脚本每次会先清空这两个目录。
+- `.github/gh-pages/wrangler.jsonc`：Cloudflare 部署配置，含域名。
+
+## 约定
+
+- 模组内容只来自已公开的创意工坊条目。
+- Git：工作流形态 `local-hub-source`。在 `main` 上提交，`git push origin main` 到 NAS；`.gitea/workflows/sync-main.yml` 快进同步到 GitHub。不直接推送 GitHub，不强制推送。`gh-pages` 由 GitHub Actions 生成，不手改。

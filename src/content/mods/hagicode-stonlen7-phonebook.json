@@ -1,0 +1,18 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865628925",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "电话本",
+    "summary": "使用背包里的「电话本」，查看游戏联系人以及已启用模组提供的号码和指令。"
+  },
+  "en": {
+    "title": "Phone Book",
+    "summary": "Use the Phone Book in your backpack to browse and dial the game's contacts and any numbers added by enabled mods."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-phonebook/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-phonebook/01-phone-directory.png",
+    "../../assets/mods/hagicode-stonlen7-phonebook/02-mod-commands.png"
+  ]
+}

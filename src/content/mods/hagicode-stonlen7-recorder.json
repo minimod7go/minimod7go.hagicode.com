@@ -1,0 +1,18 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629746",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "新录音机",
+    "summary": "桌上的录音机现在打开的是一份可搜索的对话历史:按天分段,说话人分色,可以筛选。它还会记下每位顾客访问和每件买卖物品的明细。"
+  },
+  "en": {
+    "title": "Recorder - Searchable History",
+    "summary": "The recorder on the desk now opens a searchable history of the talks, with a heading for each day, coloured speakers and filters. It also keeps what happened with each customer and each item."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-recorder/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-recorder/01-recorder-panel.jpg",
+    "../../assets/mods/hagicode-stonlen7-recorder/02-recorder-list-top.jpg"
+  ]
+}

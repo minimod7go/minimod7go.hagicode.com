@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+/* Colours follow the Workshop covers: near-black, cover yellow, slate and violet. */
+@theme {
+  --color-ink: #0e0e12;
+  --color-panel: #1b1e2a;
+  --color-line: #2e3346;
+  --color-text: #eef0f6;
+  --color-muted: #a3a9bd;
+  --color-sun: #ffd60a;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-sun);
+  outline-offset: 3px;
+}

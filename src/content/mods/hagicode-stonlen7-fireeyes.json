@@ -1,0 +1,20 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629391",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "超级放大镜",
+    "summary": "双击可以鉴定的物品，鉴定面板会直接打开，不再需要先拿放大镜。打开面板时，放大镜的镜片会自动对准物品并放大，不用自己拖动就能看清细节。"
+  },
+  "en": {
+    "title": "Fire Eyes",
+    "summary": "Inspect items the quick way: double-click an item that can be inspected and the appraisal panel opens at once, with no magnifier needed. The magnifier lens centers on the item and enlarges it, so you can read it without dragging anything."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-fireeyes/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-fireeyes/fire-eyes-01-cigarette.png",
+    "../../assets/mods/hagicode-stonlen7-fireeyes/fire-eyes-02-food-stamp.png",
+    "../../assets/mods/hagicode-stonlen7-fireeyes/fire-eyes-03-wine-berry.png",
+    "../../assets/mods/hagicode-stonlen7-fireeyes/fire-eyes-04-hand.png"
+  ]
+}

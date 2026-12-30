@@ -1,0 +1,15 @@
+{
+  "game": "duckov",
+  "workshopId": "3865598336",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "FPS 侦测器",
+    "summary": "智能性能监控，帮您找出导致卡顿的模组。"
+  },
+  "en": {
+    "title": "FPS Monitor",
+    "summary": "Intelligent performance monitoring to find lag-causing mods."
+  },
+  "preview": "../../assets/mods/ducky-fpsgo/preview.png",
+  "screenshots": []
+}

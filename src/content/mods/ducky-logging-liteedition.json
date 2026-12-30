@@ -1,0 +1,17 @@
+{
+  "game": "duckov",
+  "workshopId": "3865591149",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "高效日志不卡帧",
+    "summary": "Ducky.Logging 玩家版。"
+  },
+  "en": {
+    "title": "Efficient logging without frame drops",
+    "summary": "Ducky.Logging, player edition."
+  },
+  "preview": "../../assets/mods/ducky-logging-liteedition/preview.png",
+  "screenshots": [
+    "../../assets/mods/ducky-logging-liteedition/how-it-works.png"
+  ]
+}

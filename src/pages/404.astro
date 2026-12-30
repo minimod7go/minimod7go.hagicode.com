@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { href, UI } from '../lib/site';
+---
+
+<Base locale="zh" page="" title={UI.zh.notFound}>
+  <h1 class="text-3xl font-black">{UI.zh.notFound} · {UI.en.notFound}</h1>
+  <p class="mt-4">
+    <a href={href('zh')} class="text-sun underline">{UI.zh.home}</a> ·
+    <a href={href('en')} class="text-sun underline">{UI.en.home}</a>
+  </p>
+</Base>

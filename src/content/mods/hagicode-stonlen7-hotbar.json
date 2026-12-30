@@ -1,0 +1,19 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629512",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "物品快捷栏",
+    "summary": "给每天都要用的物品一个快捷栏。一张可以拖到屏幕任意位置的纸质面板上有 20 个键盘槽位(两排,每排十个),槽位只是指向物品当前所在的位置,物品不会被移动。"
+  },
+  "en": {
+    "title": "Hotbar - 20 Hotkey Slots for Quick Item Access",
+    "summary": "A quick bar for the items you reach for all day. 20 keyboard slots (two rows of ten) sit on a paper panel you can drag anywhere on the screen, and point at items where they already are. Items are never moved."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-hotbar/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-hotbar/01-panel-credit.png",
+    "../../assets/mods/hagicode-stonlen7-hotbar/02-restart-kept.png",
+    "../../assets/mods/hagicode-stonlen7-hotbar/03-missing-item.png"
+  ]
+}

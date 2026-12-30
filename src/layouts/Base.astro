@@ -1,0 +1,72 @@
+---
+import { GITHUB_URL, href, UI, type Locale } from '../lib/site';
+import '../styles/global.css';
+
+interface Props {
+  locale: Locale;
+  // Path of this page after the locale prefix, used for the language switch and alternates.
+  page: string;
+  title?: string;
+  description?: string;
+}
+
+const { locale, page, title, description } = Astro.props;
+const ui = UI[locale];
+const other: Locale = locale === 'zh' ? 'en' : 'zh';
+const fullTitle = title ? `${title} · minimod7go` : `minimod7go · ${ui.tagline}`;
+const url = (path: string) => new URL(path, Astro.site).href;
+const nav = [
+  ['mods/', ui.mods],
+  ['gallery/', ui.gallery],
+  ['about/', ui.about],
+] as const;
+---
+
+<!doctype html>
+<html lang={ui.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description ?? ui.intro} />
+    <link rel="icon" href="/avatar.png" />
+    <link rel="canonical" href={url(href(locale, page))} />
+    <link rel="alternate" hreflang="zh-CN" href={url(href('zh', page))} />
+    <link rel="alternate" hreflang="en" href={url(href('en', page))} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description ?? ui.intro} />
+    <meta property="og:image" content={url('/avatar.png')} />
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <header class="border-b border-line">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
+        <a href={href(locale)} class="flex items-center gap-2 text-lg font-bold">
+          <img src="/avatar.png" alt="" width="32" height="32" class="rounded" />
+          minimod7go
+        </a>
+        <nav class="ml-auto flex gap-5 text-sm">
+          {nav.map(([path, label]) => (
+            <a
+              href={href(locale, path)}
+              class:list={['hover:text-sun', page.startsWith(path) && 'text-sun']}
+              aria-current={page === path ? 'page' : undefined}
+            >
+              {label}
+            </a>
+          ))}
+          <a href={href(other, page)} lang={UI[other].lang} class="text-muted hover:text-sun">{ui.language}</a>
+        </nav>
+      </div>
+    </header>
+    <main class="mx-auto w-full max-w-6xl flex-1 px-4 py-10">
+      <slot />
+    </main>
+    <footer class="border-t border-line text-sm text-muted">
+      <div class="mx-auto flex max-w-6xl flex-wrap gap-x-6 gap-y-2 px-4 py-6">
+        <span>© {new Date().getFullYear()} minimod7go</span>
+        <span>{ui.qq}</span>
+        <a href={GITHUB_URL} class="ml-auto hover:text-sun">GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>

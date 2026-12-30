@@ -1,0 +1,68 @@
+name: Site Deploy gh-pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: site-deploy-gh-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: "24"
+
+jobs:
+  build:
+    name: Build and verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Registry neutrality
+        run: pnpm run check:registry && pnpm run test:registry
+      - name: Check, build and verify
+        run: pnpm run verify
+      - name: Assemble gh-pages payload
+        run: |
+          mkdir -p .deploy/gh-pages
+          cp .github/gh-pages/wrangler.jsonc .deploy/gh-pages/
+          cp -R dist .deploy/gh-pages/dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-gh-pages-payload
+          path: .deploy/gh-pages
+          if-no-files-found: error
+          include-hidden-files: true
+
+  deploy:
+    name: Publish to gh-pages
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    environment:
+      name: production
+      url: https://minimod7go.hagicode.com
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-gh-pages-payload
+          path: .deploy/gh-pages
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./.deploy/gh-pages
+          force_orphan: true
+          enable_jekyll: false

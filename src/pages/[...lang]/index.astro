@@ -1,0 +1,41 @@
+---
+import ModGrid from '../../components/ModGrid.astro';
+import Base from '../../layouts/Base.astro';
+import { getMods } from '../../lib/mods';
+import { GAME_IDS, GAMES, href, localePaths, UI, type Locale } from '../../lib/site';
+
+export const getStaticPaths = localePaths;
+const { locale } = Astro.props as { locale: Locale };
+const ui = UI[locale];
+const mods = await getMods();
+---
+
+<Base locale={locale} page="">
+  <section class="py-6">
+    <h1 class="text-4xl font-black text-sun sm:text-6xl">{ui.tagline}</h1>
+    <p class="mt-4 max-w-2xl text-lg text-muted">{ui.intro}</p>
+  </section>
+
+  <section class="mt-6">
+    <h2 class="mb-4 text-2xl font-bold">{ui.games}</h2>
+    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {GAME_IDS.map((game) => {
+        const count = mods.filter((mod) => mod.data.game === game).length;
+        return (
+          <li class="rounded-lg border border-line bg-panel p-4">
+            <p class="font-bold">
+              {count ? <a href={href(locale, `mods/#${game}`)} class="hover:text-sun">{GAMES[game][locale]}</a> : GAMES[game][locale]}
+            </p>
+            <p class="mt-1 text-sm text-muted">{ui.count(count)}</p>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="mb-4 text-2xl font-bold">{ui.latest}</h2>
+    <ModGrid mods={mods.slice(0, 6)} locale={locale} />
+    <p class="mt-6"><a href={href(locale, 'mods/')} class="text-sun underline underline-offset-4">{ui.allMods}</a></p>
+  </section>
+</Base>

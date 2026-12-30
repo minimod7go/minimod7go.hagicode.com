@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import { getMods } from '../../lib/mods';
+import { href, localePaths, UI, type Locale } from '../../lib/site';
+
+export const getStaticPaths = localePaths;
+const { locale } = Astro.props as { locale: Locale };
+const ui = UI[locale];
+const shots = (await getMods()).flatMap((mod) => mod.data.screenshots.map((image) => ({ image, mod })));
+---
+
+<Base locale={locale} page="gallery/" title={ui.gallery}>
+  <h1 class="text-3xl font-black">{ui.gallery}</h1>
+  <p class="mt-2 text-muted">{ui.galleryIntro}</p>
+  <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {shots.map(({ image, mod }) => (
+      <li>
+        <a href={href(locale, `mods/${mod.id}/`)} class="group block">
+          <Image src={image} alt="" width={600} class="aspect-video w-full rounded-lg border border-line bg-panel object-contain group-hover:border-sun" />
+          <span class="mt-1 block text-sm text-muted group-hover:text-sun">{mod.data[locale].title}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>

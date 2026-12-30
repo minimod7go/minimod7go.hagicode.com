@@ -1,0 +1,24 @@
+---
+import ModGrid from '../../../components/ModGrid.astro';
+import Base from '../../../layouts/Base.astro';
+import { getMods } from '../../../lib/mods';
+import { GAME_IDS, GAMES, localePaths, UI, type Locale } from '../../../lib/site';
+
+export const getStaticPaths = localePaths;
+const { locale } = Astro.props as { locale: Locale };
+const ui = UI[locale];
+const mods = await getMods();
+const groups = GAME_IDS.map((game) => ({ game, mods: mods.filter((mod) => mod.data.game === game) })).filter(
+  (group) => group.mods.length,
+);
+---
+
+<Base locale={locale} page="mods/" title={ui.mods}>
+  <h1 class="text-3xl font-black">{ui.mods}</h1>
+  {groups.map((group) => (
+    <section id={group.game} class="mt-10">
+      <h2 class="mb-4 text-2xl font-bold">{GAMES[group.game][locale]}</h2>
+      <ModGrid mods={group.mods} locale={locale} />
+    </section>
+  ))}
+</Base>

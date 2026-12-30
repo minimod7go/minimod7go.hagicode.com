@@ -1,0 +1,18 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629057",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "作弊电话",
+    "summary": "所有作弊都从一通电话开始。在店里的电话上按 * #、指令号、指令的数字,再按 #,游戏就照办。免费、即时、没有菜单。*#2*500# 加 500 现金。"
+  },
+  "en": {
+    "title": "Cheat Phone - Cheat Codes on the Shop Phone",
+    "summary": "Every cheat starts with a phone call. On the shop phone press * #, a command number, its numbers, then #, and the game does it. Free, instant, no menu. *#2*500# adds 500 cash."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-cheatphone/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-cheatphone/01-typing-a-code.png",
+    "../../assets/mods/hagicode-stonlen7-cheatphone/02-info-command.png"
+  ]
+}

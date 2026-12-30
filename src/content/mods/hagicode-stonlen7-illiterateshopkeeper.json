@@ -1,0 +1,15 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3866698240",
+  "publishedAt": "2026-12-30",
+  "zh": {
+    "title": "丈育开局",
+    "summary": "开局就很难：丈育开局。第 3 天起，游戏里的文字变成“囧”，物品图片错乱，靠夜里上课一点点学回来，直到毕业。"
+  },
+  "en": {
+    "title": "Illiterate Shopkeeper",
+    "summary": "A hard start: your shopkeeper cannot read. From day 3, text turns into blocks and item pictures get scrambled until you learn at night school."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-illiterateshopkeeper/preview.png",
+  "screenshots": []
+}

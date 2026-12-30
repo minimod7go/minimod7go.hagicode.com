@@ -1,0 +1,15 @@
+{
+  "game": "duckov",
+  "workshopId": "3865598409",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "Steam 更新实时监测",
+    "summary": "Steam Update Checker 是《逃离鸭科夫》的辅助模组，能自动检测订阅模组的更新并通过 Steam 创意工坊系统自动处理更新下载。"
+  },
+  "en": {
+    "title": "Steam Update Checker",
+    "summary": "Steam Update Checker helps players automatically detect mod updates in Escape from Duckov. When updates are detected,\nthe mod queues them for automatic processing through Steam's workshop system."
+  },
+  "preview": "../../assets/mods/hagicode-steamupdatechecker/preview.png",
+  "screenshots": []
+}

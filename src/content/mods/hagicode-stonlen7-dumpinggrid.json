@@ -1,0 +1,19 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629210",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "垃圾场翻找小游戏",
+    "summary": "垃圾场变成一张垃圾堆的网格。挖你想挖的堆,冒着陷阱的风险,离开时再看看自己错过了什么。"
+  },
+  "en": {
+    "title": "Dumping Grid Minigame - Dig the Piles",
+    "summary": "The dumping ground becomes a grid of junk piles. Dig the piles you like, risk the injury traps, and find out at the end what you missed."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-dumpinggrid/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-dumpinggrid/01-grid-layout.jpg",
+    "../../assets/mods/hagicode-stonlen7-dumpinggrid/02-digging.jpg",
+    "../../assets/mods/hagicode-stonlen7-dumpinggrid/03-reveal-top-three.jpg"
+  ]
+}

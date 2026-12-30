@@ -1,0 +1,19 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629313",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "拨号报警",
+    "summary": "撤掉了柜台下的报警按钮。需要举报顾客时，拿起店里的电话拨打报警电话：简体中文 110，英文 911，其他语言用当地报警电话，也可以填自己的号码。"
+  },
+  "en": {
+    "title": "Emergency Dial - Call Security From the Shop Phone",
+    "summary": "The alarm button under the counter is gone. When a customer should be reported, pick up the shop phone and dial the emergency number: 110 in Simplified Chinese, 911 in English, the local police number in other languages, or a number of your own."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-emergencydial/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-emergencydial/01-no-alarm-button.png",
+    "../../assets/mods/hagicode-stonlen7-emergencydial/02-dialing-110.png",
+    "../../assets/mods/hagicode-stonlen7-emergencydial/03-security-alerted.png"
+  ]
+}

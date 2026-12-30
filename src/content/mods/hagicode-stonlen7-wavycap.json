@@ -1,0 +1,19 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865665439",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "云南蘑菇",
+    "summary": "吃下一朵云南蘑菇：卖价更高、进价更低，但整间店都在你眼前晃。"
+  },
+  "en": {
+    "title": "Wavy Cap",
+    "summary": "Eat a Wavy Cap: sell higher and buy lower, while the whole shop sways."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-wavycap/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-wavycap/wavy-cap-01-sober.png",
+    "../../assets/mods/hagicode-stonlen7-wavycap/wavy-cap-02-three-doses.png",
+    "../../assets/mods/hagicode-stonlen7-wavycap/wavy-cap-03-counter.png"
+  ]
+}

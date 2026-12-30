@@ -1,0 +1,21 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629701",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "外出地图选择",
+    "summary": "在外出地图上快速找到想去的地点，安装了很多地点 Mod 也不用一页页翻。"
+  },
+  "en": {
+    "title": "Outing Picker",
+    "summary": "Find the destination you want on the going-out map quickly, even when many destination mods are installed."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-outingpicker/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-outingpicker/outing-picker-01-grid.png",
+    "../../assets/mods/hagicode-stonlen7-outingpicker/outing-picker-02-search.png",
+    "../../assets/mods/hagicode-stonlen7-outingpicker/outing-picker-03-select.png",
+    "../../assets/mods/hagicode-stonlen7-outingpicker/outing-picker-04-pin-frequent.png",
+    "../../assets/mods/hagicode-stonlen7-outingpicker/outing-picker-05-no-match.png"
+  ]
+}

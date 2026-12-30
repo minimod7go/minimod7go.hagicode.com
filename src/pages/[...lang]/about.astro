@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { GITHUB_URL, localePaths, UI, type Locale } from '../../lib/site';
+
+export const getStaticPaths = localePaths;
+const { locale } = Astro.props as { locale: Locale };
+const ui = UI[locale];
+---
+
+<Base locale={locale} page="about/" title={ui.about}>
+  <div class="max-w-2xl space-y-4">
+    <h1 class="text-3xl font-black">{ui.about}</h1>
+    {ui.aboutBody.map((line) => <p>{line}</p>)}
+    <p>{ui.qq}</p>
+    <p><a href={GITHUB_URL} class="text-sun underline underline-offset-4">github.com/minimod7go</a></p>
+  </div>
+</Base>

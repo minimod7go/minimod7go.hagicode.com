@@ -1,0 +1,7 @@
+# pnpm settings (pnpm 12 reads these here, not from package.json).
+
+# Dependency lifecycle scripts run only for approved packages.
+allowBuilds:
+  esbuild: true
+  sharp: true
+  fsevents: false

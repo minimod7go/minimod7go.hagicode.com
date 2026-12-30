@@ -1,0 +1,19 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629567",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "矿山小游戏",
+    "summary": "矿山加入了夜间地图。挖掘岩堆,获得矿石和金属,冒着受伤陷阱的风险,离开时再看看自己错过了什么。"
+  },
+  "en": {
+    "title": "Mine Minigame - Dig for Ore",
+    "summary": "A mine joins the night map. Dig the rock piles for ore and metal, risk the injury traps, and see at the end what you missed."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-mine/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-mine/01-grid-layout.jpg",
+    "../../assets/mods/hagicode-stonlen7-mine/02-digging.jpg",
+    "../../assets/mods/hagicode-stonlen7-mine/03-reveal-top-three.jpg"
+  ]
+}

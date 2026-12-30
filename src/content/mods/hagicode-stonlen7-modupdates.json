@@ -1,0 +1,20 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3865629648",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "Mod更新提醒",
+    "summary": "当你订阅的创意工坊 Mod 在 Steam 上有新版本时提醒你，让你在它出问题之前自己动手更新。"
+  },
+  "en": {
+    "title": "Mod Updates - Workshop Update Alerts",
+    "summary": "Tells you when a Workshop mod you subscribed to has a newer version on Steam, so you can update it yourself before it causes trouble."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-modupdates/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-modupdates/01-mods-screen.png",
+    "../../assets/mods/hagicode-stonlen7-modupdates/02-update-window-live.png",
+    "../../assets/mods/hagicode-stonlen7-modupdates/03-daily-reminder.png",
+    "../../assets/mods/hagicode-stonlen7-modupdates/04-settings.png"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "game": "duckov",
+  "workshopId": "3865591238",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "Ducky.Logging — 开发者版本（实时控制台）",
+    "summary": "Ducky.Logging 开发者版。"
+  },
+  "en": {
+    "title": "Efficient Logging — Developer Edition",
+    "summary": "Ducky.Logging, developer edition."
+  },
+  "preview": "../../assets/mods/ducky-logging-developeredition/preview.png",
+  "screenshots": [
+    "../../assets/mods/ducky-logging-developeredition/developer-console.png"
+  ]
+}

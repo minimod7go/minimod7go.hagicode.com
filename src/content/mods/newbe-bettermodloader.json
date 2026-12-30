@@ -1,0 +1,15 @@
+{
+  "game": "duckov",
+  "workshopId": "3865609222",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "更好的模组加载器 BML",
+    "summary": "《逃离鸭科夫》的模组管理器。用分组、排序和备份替换游戏自带的模组列表。"
+  },
+  "en": {
+    "title": "Better Mod Loader (BML)",
+    "summary": "A mod manager for Escape from Duckov. It replaces the game's own mod list with groups, ordering and backups."
+  },
+  "preview": "../../assets/mods/newbe-bettermodloader/preview.png",
+  "screenshots": []
+}
