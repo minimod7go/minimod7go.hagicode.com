@@ -31,13 +31,11 @@ pnpm run sync:mods ../Minimod7go.DuckyMods ../Minimod7go.StonlenMods
 2. `.github/workflows/deploy-gh-pages.yml` 构建并检查，把 `dist/` 和 `wrangler.jsonc` 推到 `gh-pages` 分支。Pull Request 只构建，不发布。
 3. Cloudflare Workers Builds 监听 `gh-pages`，运行 `npx wrangler deploy`，发布到 <https://minimod7go.hagicode.com>。
 
-### 首次接通 Cloudflare
+### Cloudflare 配置
 
-只需做一次：
+Worker 名为 `minimod7go-site`，已连接本仓库：生产分支 `gh-pages`，构建命令留空，部署命令 `npx wrangler deploy`，预览关闭。域名写在 `.github/gh-pages/wrangler.jsonc` 的 `routes` 里。
 
-1. 在 GitHub 上给 `minimod7go` 组织安装 [Cloudflare Workers and Pages](https://github.com/apps/cloudflare-workers-and-pages) 应用，授权本仓库。
-2. 在 Cloudflare 控制台的 Workers & Pages 里导入本仓库，Worker 名填 `minimod7go-site`，生产分支选 `gh-pages`，构建命令留空，部署命令用 `npx wrangler deploy`。
-3. 第一次部署会按 `wrangler.jsonc` 里的 `routes` 创建域名记录和证书。
+重新连接仓库时，GitHub 账号授权要在 Cloudflare 控制台里做（Workers & Pages → Worker → Settings → Builds → Connect），其余设置可以用 `cf builds` 完成。
 
 ## 许可证
 
