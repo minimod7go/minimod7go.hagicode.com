@@ -1,6 +1,10 @@
 # pnpm settings (pnpm 12 reads these here, not from package.json).
 
 # Dependency lifecycle scripts run only for approved packages.
+# @hagicode packages are first-party and used the day they are published.
+minimumReleaseAgeExclude:
+  - "@hagicode/*"
+
 allowBuilds:
   esbuild: true
   sharp: true

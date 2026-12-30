@@ -1,5 +1,8 @@
 ---
-import { GITHUB_URL, href, UI, type Locale } from '../lib/site';
+import Footer from '@hagicode/hagilight/Footer';
+import { resolveSiteLinks } from '@hagicode/hagilight-core/links';
+import { hagilightLinks } from '../lib/hagilight';
+import { href, UI, type Locale } from '../lib/site';
 import '../styles/global.css';
 
 interface Props {
@@ -20,6 +23,9 @@ const nav = [
   ['gallery/', ui.gallery],
   ['about/', ui.about],
 ] as const;
+const hagilightLocale = locale === 'zh' ? 'zh-CN' : 'en-US';
+const links = hagilightLinks(locale);
+const headerLinks = resolveSiteLinks(hagilightLocale, links).header;
 ---
 
 <!doctype html>
@@ -44,7 +50,7 @@ const nav = [
           <img src="/avatar.png" alt="" width="32" height="32" class="rounded" />
           minimod7go
         </a>
-        <nav class="ml-auto flex gap-5 text-sm">
+        <nav class="ml-auto flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
           {nav.map(([path, label]) => (
             <a
               href={href(locale, path)}
@@ -54,6 +60,10 @@ const nav = [
               {label}
             </a>
           ))}
+          <span class="hidden h-4 border-l border-line sm:block" aria-hidden="true"></span>
+          {headerLinks.map((link) => (
+            <a href={link.href} class="text-muted hover:text-sun">{link.label}</a>
+          ))}
           <a href={href(other, page)} lang={UI[other].lang} class="text-muted hover:text-sun">{ui.language}</a>
         </nav>
       </div>
@@ -61,12 +71,7 @@ const nav = [
     <main class="mx-auto w-full max-w-6xl flex-1 px-4 py-10">
       <slot />
     </main>
-    <footer class="border-t border-line text-sm text-muted">
-      <div class="mx-auto flex max-w-6xl flex-wrap gap-x-6 gap-y-2 px-4 py-6">
-        <span>© {new Date().getFullYear()} minimod7go</span>
-        <span>{ui.qq}</span>
-        <a href={GITHUB_URL} class="ml-auto hover:text-sun">GitHub</a>
-      </div>
-    </footer>
+    <p class="px-4 py-3 text-center text-sm text-muted">{ui.qq}</p>
+    <Footer locale={hagilightLocale} links={links} />
   </body>
 </html>

@@ -18,6 +18,7 @@ pnpm run sync:mods <模组仓库目录>...
 
 - `src/pages/[...lang]/`：页面，每个页面生成中英两份。
 - `src/lib/site.ts`：界面文字、游戏名称、路径函数。新增文字要同时写 `zh` 和 `en`。
+- 页尾是 `@hagicode/hagilight/Footer`，页头复用它的 HagiCode 链接；对默认链接的改动都在 `src/lib/hagilight.ts`。没有启用 `hagilight()` 集成，它会带来 HagiCode 的访问统计。
 - `src/content/mods/`、`src/assets/mods/`：`scripts/sync-mods.mjs` 生成，脚本每次会先清空这两个目录。
 - `.github/gh-pages/wrangler.jsonc`：Cloudflare 部署配置，含域名。
 

@@ -2,7 +2,7 @@
 
 minimod7go 的网站，展示我们做的游戏模组、游戏截图和介绍。中文在 `/`，英文在 `/en/`。
 
-技术栈：Astro 7（静态输出）、Tailwind CSS 4、TypeScript、pnpm 12、Node.js 24。
+技术栈：Astro 7（静态输出）、Tailwind CSS 4、TypeScript、pnpm 12、Node.js 24。页尾使用 HagiLight 的共享组件。
 
 ## 本地运行
 

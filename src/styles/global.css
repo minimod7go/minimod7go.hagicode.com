@@ -10,6 +10,13 @@
   --color-sun: #ffd60a;
 }
 
+/* HagiLight's footer takes its colours from these. */
+:root {
+  --hagilight-footer-accent: var(--color-sun);
+  --hagilight-footer-border: var(--color-line);
+  --hagilight-footer-color: var(--color-muted);
+}
+
 body {
   background: var(--color-ink);
   color: var(--color-text);
