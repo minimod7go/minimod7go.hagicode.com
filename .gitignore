@@ -6,3 +6,13 @@ dist/
 .deploy/
 .deja/
 .DS_Store
+
+# macOS
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+__MACOSX/
