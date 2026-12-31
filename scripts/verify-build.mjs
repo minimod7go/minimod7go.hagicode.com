@@ -15,9 +15,10 @@ for (const file of globSync('dist/**/*.html')) {
     if (!existsSync(target)) problems.push(`${file}: broken link ${link}`);
   }
 }
-// Wiki pages come in pairs with the same three sections, and belong to a listed mod.
+// Every listed mod has a wiki: a pair of pages with the same three sections.
 const SECTIONS = { zh: ['功能', '使用方法', '常见问题'], en: ['Features', 'How to use', 'FAQ'] };
 const wikis = readdirSync('src/content/wiki');
+for (const id of mods) if (!wikis.includes(id)) problems.push(`mod without a wiki: ${id}`);
 for (const id of wikis) {
   if (!mods.includes(id)) problems.push(`wiki for an unknown mod: ${id}`);
   for (const [locale, sections] of Object.entries(SECTIONS)) {
