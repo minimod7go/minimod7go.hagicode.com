@@ -1,5 +1,6 @@
 ---
-import { Image } from 'astro:assets';
+import { getImage, Image } from 'astro:assets';
+import Lightbox from '../../components/Lightbox.astro';
 import Base from '../../layouts/Base.astro';
 import { getMods } from '../../lib/mods';
 import { href, localePaths, UI, type Locale } from '../../lib/site';
@@ -7,20 +8,32 @@ import { href, localePaths, UI, type Locale } from '../../lib/site';
 export const getStaticPaths = localePaths;
 const { locale } = Astro.props as { locale: Locale };
 const ui = UI[locale];
-const shots = (await getMods()).flatMap((mod) => mod.data.screenshots.map((image) => ({ image, mod })));
+const shots = await Promise.all(
+  (await getMods()).flatMap((mod) =>
+    mod.data.screenshots.map(async (image) => ({ image, mod, full: await getImage({ src: image, quality: 90 }) })),
+  ),
+);
 ---
 
 <Base locale={locale} page="gallery/" title={ui.gallery}>
   <h1 class="text-3xl font-black">{ui.gallery}</h1>
   <p class="mt-2 text-muted">{ui.galleryIntro}</p>
   <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-    {shots.map(({ image, mod }) => (
+    {shots.map(({ image, mod, full }) => (
       <li>
-        <a href={href(locale, `mods/${mod.id}/`)} class="group block">
-          <Image src={image} alt="" width={600} class="aspect-video w-full rounded-lg border border-line bg-panel object-contain group-hover:border-sun" />
-          <span class="mt-1 block text-sm text-muted group-hover:text-sun">{mod.data[locale].title}</span>
+        <a
+          href={full.src}
+          data-zoom
+          data-caption={mod.data[locale].title}
+          data-mod={href(locale, `mods/${mod.id}/`)}
+          aria-label={`${ui.enlarge}: ${mod.data[locale].title}`}
+          class="block cursor-zoom-in"
+        >
+          <Image src={image} alt="" width={600} class="aspect-video w-full rounded-lg border border-line bg-panel object-contain transition-colors hover:border-sun" />
         </a>
+        <a href={href(locale, `mods/${mod.id}/`)} class="mt-1 block text-sm text-muted hover:text-sun">{mod.data[locale].title}</a>
       </li>
     ))}
   </ul>
+  <Lightbox locale={locale} />
 </Base>

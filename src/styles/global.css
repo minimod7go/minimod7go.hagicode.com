@@ -18,6 +18,8 @@
 }
 
 body {
+  /* The home page shelf is as wide as the viewport, scrollbar included. */
+  overflow-x: clip;
   background: var(--color-ink);
   color: var(--color-text);
   font-family: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
@@ -26,4 +28,9 @@ body {
 a:focus-visible {
   outline: 2px solid var(--color-sun);
   outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-sun);
+  color: var(--color-ink);
 }

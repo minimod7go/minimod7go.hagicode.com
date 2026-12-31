@@ -1,5 +1,6 @@
 ---
 import ModGrid from '../../components/ModGrid.astro';
+import Shelf from '../../components/Shelf.astro';
 import Base from '../../layouts/Base.astro';
 import { getMods } from '../../lib/mods';
 import { GAME_IDS, GAMES, href, localePaths, UI, type Locale } from '../../lib/site';
@@ -11,12 +12,14 @@ const mods = await getMods();
 ---
 
 <Base locale={locale} page="">
-  <section class="py-6">
-    <h1 class="text-4xl font-black text-sun sm:text-6xl">{ui.tagline}</h1>
-    <p class="mt-4 max-w-2xl text-lg text-muted">{ui.intro}</p>
+  <section>
+    <h1 class="text-3xl font-black text-sun sm:text-5xl">{ui.tagline}</h1>
+    <p class="mt-3 max-w-3xl text-muted sm:text-lg">{ui.intro}</p>
   </section>
 
-  <section class="mt-6">
+  <Shelf mods={mods} locale={locale} />
+
+  <section class="mt-16">
     <h2 class="mb-4 text-2xl font-bold">{ui.games}</h2>
     <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {GAME_IDS.map((game) => {

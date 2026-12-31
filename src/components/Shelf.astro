@@ -1,0 +1,181 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { getImage } from 'astro:assets';
+import { GAMES, href, UI, type Locale } from '../lib/site';
+
+interface Props {
+  mods: CollectionEntry<'mods'>[];
+  locale: Locale;
+}
+
+const { mods, locale } = Astro.props;
+const ui = UI[locale];
+const covers = await Promise.all(
+  mods.map(async ({ id, data }) => ({
+    id,
+    data,
+    image: await getImage({ src: data.preview, height: 640, width: Math.round((640 * data.preview.width) / data.preview.height) }),
+  })),
+);
+---
+
+<section class="shelf" data-shelf aria-label={ui.shelf}>
+  <div class="stage">
+    <ul class="flat">
+      {covers.map(({ id, data, image }) => (
+        <li>
+          <a href={href(locale, `mods/${id}/`)} data-card data-title={data[locale].title} data-game={GAMES[data.game][locale]}>
+            <img
+              src={image.src}
+              width={image.attributes.width}
+              height={image.attributes.height}
+              alt={data[locale].title}
+              loading="lazy"
+            />
+          </a>
+        </li>
+      ))}
+    </ul>
+    <canvas tabindex="0" role="img" aria-label={ui.shelfHint}></canvas>
+  </div>
+
+  <div class="bar">
+    <button type="button" data-shelf-step="-1" aria-label={ui.previous}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+    </button>
+    <div class="caption" aria-live="polite">
+      <p class="name" data-shelf-title></p>
+      <p class="meta"><span data-shelf-game></span><span data-shelf-count></span></p>
+    </div>
+    <button type="button" data-shelf-step="1" aria-label={ui.next}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    <a class="open" data-shelf-open href={href(locale, 'mods/')}>{ui.open}</a>
+  </div>
+</section>
+
+<script>
+  // three.js is fetched only where it can be used.
+  const shelves = document.querySelectorAll<HTMLElement>('[data-shelf]');
+  if (shelves.length && document.createElement('canvas').getContext('webgl2')) {
+    import('../lib/shelf').then(({ default: setup }) => shelves.forEach(setup));
+  }
+</script>
+
+<style>
+  .shelf {
+    margin-inline: calc(50% - 50vw);
+  }
+  .stage {
+    position: relative;
+    height: clamp(250px, min(54vh, 92vw), 540px);
+  }
+  .flat {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    height: 100%;
+    overflow-x: auto;
+    padding-inline: 1rem;
+    scroll-snap-type: x mandatory;
+  }
+  .flat li {
+    flex: none;
+    height: min(72%, 62vw);
+    scroll-snap-align: center;
+  }
+  .flat a,
+  .flat img {
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: none;
+  }
+  canvas {
+    display: none;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    touch-action: pan-y;
+    cursor: grab;
+    user-select: none;
+  }
+  canvas:focus-visible {
+    outline: 2px solid var(--color-sun);
+    outline-offset: -2px;
+  }
+  .bar {
+    display: none;
+  }
+  .is-3d .flat {
+    display: none;
+  }
+  .is-3d canvas {
+    display: block;
+  }
+  .is-3d .bar {
+    display: grid;
+    grid-template-columns: auto minmax(0, 26rem) auto;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    padding-inline: 1rem;
+    text-align: center;
+  }
+  .caption {
+    min-height: 4.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .name {
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+  .meta {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    color: var(--color-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  button {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--color-line);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  button:hover {
+    border-color: var(--color-sun);
+    color: var(--color-sun);
+  }
+  button:focus-visible {
+    outline: 2px solid var(--color-sun);
+    outline-offset: 3px;
+  }
+  button svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .open {
+    grid-column: 1 / -1;
+    justify-self: center;
+    background: var(--color-sun);
+    color: var(--color-ink);
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 0.625rem 1.5rem;
+  }
+</style>

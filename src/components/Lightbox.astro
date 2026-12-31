@@ -1,0 +1,115 @@
+---
+import { UI, type Locale } from '../lib/site';
+
+// Full-screen viewer for every <a data-zoom> on the page. Without JavaScript those links open the picture.
+// Link attributes: data-caption, and data-mod for a link to the mod's page.
+const { locale } = Astro.props as { locale: Locale };
+const ui = UI[locale];
+---
+
+<dialog class="viewer" aria-label={ui.viewer}>
+  <div class="bar">
+    <p class="caption" aria-live="polite"><span data-viewer-caption></span><span class="count" data-viewer-count></span></p>
+    <button type="button" data-viewer-zoom aria-pressed="false">{ui.zoom}</button>
+    <button type="button" data-viewer-close autofocus>{ui.close}</button>
+  </div>
+  <div class="frame"><img alt="" /></div>
+  <div class="bar foot">
+    <button type="button" data-viewer-step="-1">{ui.previousImage}</button>
+    <a data-viewer-mod>{ui.open}</a>
+    <button type="button" data-viewer-step="1">{ui.nextImage}</button>
+  </div>
+</dialog>
+
+<script>
+  import '../lib/lightbox';
+</script>
+
+<style is:global>
+  html:has(.viewer[open]) {
+    overflow: hidden;
+  }
+  .viewer[open] {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+  }
+  .viewer {
+    width: 100vw;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: var(--color-ink);
+    color: var(--color-text);
+  }
+  .viewer .bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+  }
+  .viewer .foot {
+    justify-content: center;
+  }
+  .viewer .caption {
+    margin-right: auto;
+    min-width: 0;
+    font-weight: 700;
+  }
+  .viewer .count {
+    margin-left: 0.75rem;
+    font-weight: 400;
+    color: var(--color-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .viewer button,
+  .viewer [data-viewer-mod] {
+    flex: none;
+    min-height: 2.75rem;
+    padding: 0.5rem 1.1rem;
+    border: 1px solid var(--color-line);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .viewer button:hover {
+    border-color: var(--color-sun);
+    color: var(--color-sun);
+  }
+  .viewer button[aria-pressed='true'],
+  .viewer [data-viewer-mod] {
+    background: var(--color-sun);
+    border-color: var(--color-sun);
+    color: var(--color-ink);
+    font-weight: 700;
+  }
+  .viewer button:focus-visible {
+    outline: 2px solid var(--color-sun);
+    outline-offset: 3px;
+  }
+  .viewer [hidden] {
+    display: none;
+  }
+  /* `safe` keeps the left and top edges reachable once the picture is larger than the frame. */
+  .viewer .frame {
+    display: flex;
+    align-items: safe center;
+    justify-content: safe center;
+    overflow: auto;
+  }
+  .viewer img {
+    flex: none;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    cursor: zoom-in;
+    touch-action: pan-y pinch-zoom;
+  }
+  .viewer .zoomed img {
+    max-width: none;
+    max-height: none;
+    cursor: zoom-out;
+    touch-action: auto;
+  }
+</style>

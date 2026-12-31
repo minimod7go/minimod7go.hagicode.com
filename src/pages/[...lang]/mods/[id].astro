@@ -1,5 +1,6 @@
 ---
-import { Image } from 'astro:assets';
+import { getImage, Image } from 'astro:assets';
+import Lightbox from '../../../components/Lightbox.astro';
 import Base from '../../../layouts/Base.astro';
 import { getMods } from '../../../lib/mods';
 import { GAMES, localePaths, UI, workshopUrl, type Locale } from '../../../lib/site';
@@ -15,11 +16,16 @@ export async function getStaticPaths() {
 const { locale, mod } = Astro.props as { locale: Locale; mod: CollectionEntry<'mods'> };
 const ui = UI[locale];
 const { data } = mod;
+const [cover, ...shots] = await Promise.all(
+  [data.preview, ...data.screenshots].map((src) => getImage({ src, quality: 90 })),
+);
 ---
 
 <Base locale={locale} page={`mods/${mod.id}/`} title={data[locale].title} description={data[locale].summary}>
   <div class="grid gap-8 md:grid-cols-2">
-    <Image src={data.preview} alt="" width={800} loading="eager" class="w-full rounded-lg border border-line" />
+    <a href={cover.src} data-zoom data-caption={data[locale].title} aria-label={`${ui.enlarge}: ${data[locale].title}`} class="block cursor-zoom-in self-start">
+      <Image src={data.preview} alt="" width={800} loading="eager" class="w-full rounded-lg border border-line" />
+    </a>
     <div>
       <p class="text-sm text-muted">{GAMES[data.game][locale]}</p>
       <h1 class="mt-1 text-3xl font-black">{data[locale].title}</h1>
@@ -36,10 +42,13 @@ const { data } = mod;
     <section class="mt-12">
       <h2 class="mb-4 text-2xl font-bold">{ui.screenshots}</h2>
       <div class="grid gap-4 sm:grid-cols-2">
-        {data.screenshots.map((shot) => (
-          <Image src={shot} alt={`${data[locale].title} · ${ui.screenshots}`} width={800} class="w-full rounded-lg border border-line" />
+        {data.screenshots.map((shot, i) => (
+          <a href={shots[i].src} data-zoom data-caption={data[locale].title} aria-label={`${ui.enlarge}: ${data[locale].title} ${i + 1}`} class="block cursor-zoom-in self-start">
+            <Image src={shot} alt="" width={800} class="w-full rounded-lg border border-line transition-colors hover:border-sun" />
+          </a>
         ))}
       </div>
     </section>
   )}
+  <Lightbox locale={locale} />
 </Base>
