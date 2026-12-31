@@ -4,7 +4,7 @@ import Lightbox from '../../../components/Lightbox.astro';
 import Base from '../../../layouts/Base.astro';
 import { getMods } from '../../../lib/mods';
 import { GAMES, localePaths, UI, workshopUrl, type Locale } from '../../../lib/site';
-import type { CollectionEntry } from 'astro:content';
+import { getEntry, render, type CollectionEntry } from 'astro:content';
 
 export async function getStaticPaths() {
   const mods = await getMods();
@@ -16,6 +16,8 @@ export async function getStaticPaths() {
 const { locale, mod } = Astro.props as { locale: Locale; mod: CollectionEntry<'mods'> };
 const ui = UI[locale];
 const { data } = mod;
+const wiki = await getEntry('wiki', `${mod.id}/${locale}`);
+const Wiki = wiki && (await render(wiki)).Content;
 const [cover, ...shots] = await Promise.all(
   [data.preview, ...data.screenshots].map((src) => getImage({ src, quality: 90 })),
 );
@@ -50,5 +52,6 @@ const [cover, ...shots] = await Promise.all(
       </div>
     </section>
   )}
+  {Wiki && <article class="wiki mt-12"><Wiki /></article>}
   <Lightbox locale={locale} />
 </Base>

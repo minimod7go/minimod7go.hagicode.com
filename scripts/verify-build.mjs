@@ -15,9 +15,20 @@ for (const file of globSync('dist/**/*.html')) {
     if (!existsSync(target)) problems.push(`${file}: broken link ${link}`);
   }
 }
+// Wiki pages come in pairs with the same three sections, and belong to a listed mod.
+const SECTIONS = { zh: ['功能', '使用方法', '常见问题'], en: ['Features', 'How to use', 'FAQ'] };
+const wikis = readdirSync('src/content/wiki');
+for (const id of wikis) {
+  if (!mods.includes(id)) problems.push(`wiki for an unknown mod: ${id}`);
+  for (const [locale, sections] of Object.entries(SECTIONS)) {
+    const file = `src/content/wiki/${id}/${locale}.md`;
+    const found = existsSync(file) ? [...readFileSync(file, 'utf8').matchAll(/^## (.+)$/gm)].map((m) => m[1]) : [];
+    if (found.join() !== sections.join()) problems.push(`${file}: needs the sections ${sections.join(', ')}`);
+  }
+}
 if (mods.length === 0) problems.push('no mods in src/content/mods');
 if (problems.length) {
   console.error(problems.join('\n'));
   process.exit(1);
 }
-console.log(`Verified ${mods.length} mods in 2 languages.`);
+console.log(`Verified ${mods.length} mods in 2 languages; ${wikis.length} have a wiki.`);

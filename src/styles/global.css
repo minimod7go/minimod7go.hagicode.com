@@ -34,3 +34,13 @@ a:focus-visible {
   background: var(--color-sun);
   color: var(--color-ink);
 }
+
+/* Rendered Markdown of a mod's wiki. */
+.wiki { max-width: 70ch; overflow-wrap: anywhere; }
+.wiki h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; font-weight: 700; }
+.wiki h3 { margin: 1.25rem 0 0.25rem; font-weight: 700; }
+.wiki p, .wiki ul, .wiki ol, .wiki table { margin: 0.75rem 0; }
+.wiki ul { list-style: disc; padding-left: 1.25rem; }
+.wiki ol { list-style: decimal; padding-left: 1.25rem; }
+.wiki th, .wiki td { border: 1px solid var(--color-line); padding: 0.375rem 0.75rem; text-align: left; }
+.wiki code { background: var(--color-panel); border-radius: 4px; padding: 0 0.25rem; }

@@ -20,4 +20,7 @@ const mods = defineCollection({
   },
 });
 
-export const collections = { mods };
+// Hand-written pages: src/content/wiki/<mod id>/{zh,en}.md. Kept apart from the directories sync:mods clears.
+const wiki = defineCollection({ loader: glob({ pattern: '*/{zh,en}.md', base: './src/content/wiki' }) });
+
+export const collections = { mods, wiki };
