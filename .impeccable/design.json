@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T00:44:00+00:00",
+  "title": "Design System: minimod7go",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "柜底黑",
+        "canonical": "#0e0e12",
+        "tonalRamp": [
+          "#151519",
+          "#282834",
+          "#414153",
+          "#5b5b76",
+          "#7b7b98",
+          "#a3a3b8",
+          "#cbcbd7",
+          "#eeeef1"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "展板蓝灰",
+        "canonical": "#1b1e2a",
+        "tonalRamp": [
+          "#13151b",
+          "#242838",
+          "#3a405a",
+          "#525b7f",
+          "#707aa3",
+          "#9ca3bf",
+          "#c7cbdb",
+          "#edeef2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "缝线灰",
+        "canonical": "#2e3346",
+        "tonalRamp": [
+          "#13151b",
+          "#242837",
+          "#3b4159",
+          "#535c7e",
+          "#717ca2",
+          "#9da4be",
+          "#c8ccdb",
+          "#edeef2"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "标签白",
+        "canonical": "#eef0f6",
+        "tonalRamp": [
+          "#12141c",
+          "#20273c",
+          "#333f61",
+          "#485889",
+          "#6678ae",
+          "#94a1c7",
+          "#c3cadf",
+          "#eceef3"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "说明灰",
+        "canonical": "#a3a9bd",
+        "tonalRamp": [
+          "#14151a",
+          "#262a35",
+          "#3e4356",
+          "#575f7a",
+          "#767f9d",
+          "#a0a6bb",
+          "#cacdd9",
+          "#eeeff2"
+        ]
+      },
+      "sun": {
+        "role": "primary",
+        "displayName": "封面黄",
+        "canonical": "#ffd60a",
+        "tonalRamp": [
+          "#282206",
+          "#5c4c00",
+          "#947b00",
+          "#d1ae00",
+          "#ffd814",
+          "#ffe45c",
+          "#fff0a3",
+          "#fbf7e4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "首页大标题"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "页面标题"
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "分区标题"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "当前模组名"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "正文"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "导航和说明"
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "shelf-ease",
+        "value": "1 - exp(-8t)",
+        "purpose": "陈列架移动"
+      },
+      {
+        "name": "tilt-ease",
+        "value": "1 - exp(-10t)",
+        "purpose": "封面倾斜"
+      },
+      {
+        "name": "hover-colors",
+        "value": "150ms",
+        "purpose": "悬停变色"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "陈列架和看图里的主操作。",
+      "html": "<button class=\"ds-primary\">查看模组</button>",
+      "css": ".ds-primary{display:inline-block;font-family:system-ui,sans-serif;background:#ffd60a;color:#0e0e12;font-weight:700;border:0;cursor:pointer;border-radius:999px;padding:10px 24px}.ds-primary:focus-visible{outline:2px solid #ffd60a;outline-offset:3px}"
+    },
+    {
+      "name": "Subscribe Button",
+      "kind": "button",
+      "refersTo": "button-subscribe",
+      "description": "详情页的订阅按钮。",
+      "html": "<button class=\"ds-subscribe\">在创意工坊订阅</button>",
+      "css": ".ds-subscribe{display:inline-block;font-family:system-ui,sans-serif;background:#ffd60a;color:#0e0e12;font-weight:700;border:0;cursor:pointer;border-radius:6px;padding:12px 20px}.ds-subscribe:focus-visible{outline:2px solid #ffd60a;outline-offset:3px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "翻页、关闭等次要操作。",
+      "html": "<button class=\"ds-outline\">下一张</button>",
+      "css": ".ds-outline{font-family:system-ui,sans-serif;background:#0e0e12;color:#eef0f6;border:1px solid #2e3346;border-radius:999px;min-height:44px;padding:8px 18px;cursor:pointer}.ds-outline:hover{border-color:#ffd60a;color:#ffd60a}.ds-outline:focus-visible{outline:2px solid #ffd60a;outline-offset:3px}"
+    },
+    {
+      "name": "Mod Card",
+      "kind": "card",
+      "refersTo": "card-mod",
+      "description": "模组列表里的卡片。",
+      "html": "<a class=\"ds-card\" href=\"#\"><span class=\"ds-card-game\">逃离鸭科夫</span><strong>FPS 侦测器</strong></a>",
+      "css": ".ds-card{display:flex;flex-direction:column;gap:4px;width:260px;padding:16px;font-family:system-ui,sans-serif;background:#1b1e2a;color:#eef0f6;border:1px solid #2e3346;border-radius:8px;text-decoration:none}.ds-card:hover{border-color:#ffd60a}.ds-card-game{font-size:12px;color:#a3a9bd}.ds-card:focus-visible{outline:2px solid #ffd60a;outline-offset:3px}"
+    },
+    {
+      "name": "Header Link",
+      "kind": "nav",
+      "description": "页头链接，当前页为黄色。",
+      "html": "<nav class=\"ds-nav\"><a aria-current=\"page\" href=\"#\">模组</a><a href=\"#\">图片</a></nav>",
+      "css": ".ds-nav{display:flex;gap:20px;padding:12px;background:#0e0e12;font-family:system-ui,sans-serif;font-size:14px}.ds-nav a{color:#eef0f6;text-decoration:none}.ds-nav a:hover,.ds-nav a[aria-current]{color:#ffd60a}"
+    }
+  ],
+  "narrative": {
+    "northStar": "模组陈列柜",
+    "overview": "网站是一个暗色的陈列柜，模组的封面和游戏截图是展品。封面自带巨大的黄色提问和前后对比，画面本身很响，所以界面退后：近黑的底、灰蓝的面板、细边线，黄色只用来指出标题、当前位置和下一步。\n\n普通组件是扁平的。立体和光影现在只出现在首页陈列架；以后其他页面也可以加立体效果，前提是它用来展示模组画面。",
+    "keyCharacteristics": [
+      "深色单一主题，一种强调色。",
+      "画面按原比例展示，细节可以放大看。",
+      "中英两份，版式要同时容得下两种长度。",
+      "动效跟随访客的操作。页面自己发起的动作只有陈列架开场滚入一次。"
+    ],
+    "rules": [
+      {
+        "name": "The One Yellow Rule",
+        "body": "黄色是唯一的强调色。新的状态先用它或灰阶表达，不另加颜色。",
+        "section": "colors"
+      },
+      {
+        "name": "The True Cover Rule",
+        "body": "灯光只打在封面侧边。正对访客的封面保持创意工坊原色，反光只在鼠标悬停时出现，强度很低。",
+        "section": "elevation"
+      },
+      {
+        "name": "The Depth Serves The Artifact Rule",
+        "body": "立体效果只用来展示模组画面，按钮、文字和面板保持扁平。",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** 让封面和截图完整显示，用衬底补空，不裁切。",
+      "**Do** 给每段界面文字写中英两份。",
+      "**Do** 为每个增强效果准备没有 WebGL 或 JavaScript 时也能用的版本。",
+      "**Do** 响应 `prefers-reduced-motion`。",
+      "**Do** 沿用组织头像和 HagiLight 页头链接、页尾。"
+    ],
+    "donts": [
+      "**Don't** 给普通卡片和按钮加阴影或立体效果。",
+      "**Don't** 引入第二种强调色。",
+      "**Don't** 自动轮播，或做访客停不下来的循环动画。",
+      "**Don't** 为了光效改变封面正面的颜色。"
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "f4a6da96e9552fddb4fd60f252db54af0014e8f004bd37c2c7c1898c782eed4e"
+  }
+}
