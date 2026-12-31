@@ -19,7 +19,7 @@ export const UI = {
   zh: {
     lang: 'zh-CN',
     tagline: '我们做的游戏模组',
-    intro: '我们给《逃离鸭科夫》《深空当铺：可能是偷的》和《泰拉瑞亚》做模组，《以撒的结合：重生》的模组刚开始准备。',
+    intro: '我们给《逃离鸭科夫》《深空当铺：可能是偷的》《泰拉瑞亚》和《以撒的结合：重生》做模组。',
     home: '首页',
     mods: '模组',
     gallery: '图片',
@@ -54,7 +54,7 @@ export const UI = {
   en: {
     lang: 'en',
     tagline: 'Game mods we make',
-    intro: 'We make mods for Escape from Duckov, Probably Stolen and Terraria, and are getting started on The Binding of Isaac: Rebirth.',
+    intro: 'We make mods for Escape from Duckov, Probably Stolen, Terraria and The Binding of Isaac: Rebirth.',
     home: 'Home',
     mods: 'Mods',
     gallery: 'Gallery',

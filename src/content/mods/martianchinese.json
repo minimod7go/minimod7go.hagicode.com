@@ -1,0 +1,15 @@
+{
+  "game": "terraria",
+  "workshopId": "3865627330",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "火星文语言包",
+    "summary": "把泰拉瑞亚的简体中文换成火星文。"
+  },
+  "en": {
+    "title": "Martian Chinese",
+    "summary": "Turns the Simplified Chinese text of Terraria into \"Martian script\" (huoxingwen), a playful way of writing Chinese with look-alike characters."
+  },
+  "preview": "../../assets/mods/martianchinese/preview.png",
+  "screenshots": []
+}

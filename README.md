@@ -20,10 +20,12 @@ pnpm run verify    # astro check、构建、检查页面和站内链接
 模组发布或修改后，用本机的模组仓库重新生成：
 
 ```bash
-pnpm run sync:mods ../Minimod7go.DuckyMods ../Minimod7go.StonlenMods
+pnpm run sync:mods ../Minimod7go.{DuckyMods,StonlenMods,TerrariaMods,IsaacMods,BrotatoMods}
 ```
 
-脚本读取各模组的 `workshop/workshop.json`，只收录 Steam 公开接口能查到的公开条目。本仓库是公开的，模组源码仓库不是，所以不要在这里放创意工坊页面上没有的内容。
+命令每次会清空上面两个目录再重新生成，所以要一次传入全部模组仓库，漏掉的仓库里的模组会从网站上消失（脚本会列出这次少掉的条目）。
+
+脚本读取各模组的 `workshop/workshop.json`（泰拉瑞亚模组是 `workshop/titles.json`），只收录 Steam 公开接口能查到的公开条目。泰拉瑞亚模组会收录 `workshop/screenshots/` 里的全部图片，同步后要和创意工坊页面核对，别带上废弃的旧图。本仓库是公开的，模组源码仓库不是，所以不要在这里放创意工坊页面上没有的内容。
 
 ## 发布
 

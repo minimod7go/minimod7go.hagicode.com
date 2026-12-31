@@ -1,0 +1,20 @@
+{
+  "game": "probably-stolen",
+  "workshopId": "3866961425",
+  "publishedAt": "2026-12-31",
+  "zh": {
+    "title": "物品词条（Beta）",
+    "summary": "新到手的东西可能带着词条：有的过夜就化，有的招贼，有的其实很值钱。"
+  },
+  "en": {
+    "title": "Item Affixes (Beta)",
+    "summary": "Every new item may carry a trait and a value: some melt overnight, some draw thieves, some turn out to be worth a fortune."
+  },
+  "preview": "../../assets/mods/hagicode-stonlen7-itemaffixes/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-01-colors.png",
+    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-02-ice.png",
+    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-03-origin.png",
+    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-04-report.png"
+  ]
+}

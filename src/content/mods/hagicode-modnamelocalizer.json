@@ -1,0 +1,21 @@
+{
+  "game": "duckov",
+  "workshopId": "3866999986",
+  "publishedAt": "2026-12-31",
+  "zh": {
+    "title": "模组名称本地化",
+    "summary": "在游戏的 Mods 界面里，用你的游戏语言显示各个模组的名字。看不懂的模组名不用再猜。"
+  },
+  "en": {
+    "title": "Mod Name Localizer",
+    "summary": "Shows each mod's name in your game language in the Mods screen, so you no longer have to guess what a mod is."
+  },
+  "preview": "../../assets/mods/hagicode-modnamelocalizer/preview.png",
+  "screenshots": [
+    "../../assets/mods/hagicode-modnamelocalizer/01-game-list-on.png",
+    "../../assets/mods/hagicode-modnamelocalizer/02-game-list-off.png",
+    "../../assets/mods/hagicode-modnamelocalizer/03-game-list-japanese.png",
+    "../../assets/mods/hagicode-modnamelocalizer/04-bml-list-on.png",
+    "../../assets/mods/hagicode-modnamelocalizer/05-bml-list-off.png"
+  ]
+}

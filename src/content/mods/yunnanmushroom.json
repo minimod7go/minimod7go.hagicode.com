@@ -1,0 +1,20 @@
+{
+  "game": "terraria",
+  "workshopId": "3865642690",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "云南蘑菇",
+    "summary": "吃得越多越强，眼前的世界也越不对劲。"
+  },
+  "en": {
+    "title": "Yunnan Mushroom",
+    "summary": "A mushroom that makes you stronger, and the world stranger, the more you eat."
+  },
+  "preview": "../../assets/mods/yunnanmushroom/preview.png",
+  "screenshots": [
+    "../../assets/mods/yunnanmushroom/yunnan-01-normal.png",
+    "../../assets/mods/yunnanmushroom/yunnan-02-tripping.png",
+    "../../assets/mods/yunnanmushroom/yunnan-03-full.png",
+    "../../assets/mods/yunnanmushroom/yunnan-04-demo.gif"
+  ]
+}

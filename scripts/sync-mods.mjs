@@ -2,20 +2,31 @@
 // Usage: pnpm run sync:mods <mods-repo-dir>...
 // This repository is public and the mod repositories are private: only what is already public on the
 // Steam Workshop is copied. An item is included only when Steam's public API can see it.
-import { cpSync, globSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, globSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 
 const GAMES = { 3167020: 'duckov', 4348910: 'probably-stolen', 105600: 'terraria', 1281930: 'terraria', 250900: 'isaac' };
 const repos = process.argv.slice(2);
 if (repos.length === 0) throw new Error('Usage: pnpm run sync:mods <mods-repo-dir>...');
 
+// Most mods describe their item in workshop/workshop.json. The Terraria mods use workshop/titles.json: the same
+// facts under other keys, no visibility field, and screenshots that are only the files in workshop/screenshots.
+const readItem = (repo, file) => {
+  const dir = path.join(repo, path.dirname(file));
+  const data = JSON.parse(readFileSync(path.join(repo, file), 'utf8'));
+  if (path.basename(file) === 'workshop.json') return { dir, data };
+  const languages = Object.fromEntries(
+    Object.entries(data.titles).map(([key, title]) => [key, { title, description: data.descriptions[key] }]),
+  );
+  const screenshots = globSync('screenshots/*.{png,jpg,gif}', { cwd: dir }).sort();
+  return { dir, data: { ...data, languages, screenshots, visibility: 'public' } };
+};
+
 const found = repos.flatMap((repo) =>
-  globSync('**/workshop.json', { cwd: repo, exclude: (p) => /(^|\/)(node_modules|bin|obj|artifacts)$/.test(p) }).map(
-    (file) => {
-      const dir = path.join(repo, path.dirname(file));
-      return { dir, data: JSON.parse(readFileSync(path.join(repo, file), 'utf8')) };
-    },
-  ),
+  globSync(['**/workshop.json', '**/workshop/titles.json'], {
+    cwd: repo,
+    exclude: (p) => /(^|\/)(node_modules|bin|obj|artifacts)$/.test(p),
+  }).map((file) => readItem(repo, file)),
 );
 const candidates = found.filter((m) => Number(m.data.publishedFileId) > 0 && m.data.visibility === 'public');
 
@@ -36,9 +47,13 @@ if (live.size === 0) throw new Error('Steam reports no public item; keeping the 
 // First prose paragraph of a BBCode description, without the contact line at the top.
 const summaryOf = (dir, file) =>
   readFileSync(path.join(dir, file), 'utf8')
+    .replace(/\[img\][\s\S]*?\[\/img\]/gi, '')
     .split(/\n\s*\n/)
     .map((p) => p.replace(/\[\/?[^\]]+\]/g, '').trim())
     .find((p) => p && !/^QQ/.test(p) && !/^(功能|Features)$/.test(p)) ?? '';
+
+// Read before the content is cleared, to report mods that this run drops.
+const previous = globSync('src/content/mods/*.json').map((file) => JSON.parse(readFileSync(file, 'utf8')).workshopId);
 
 rmSync('src/content/mods', { recursive: true, force: true });
 rmSync('src/assets/mods', { recursive: true, force: true });
@@ -50,6 +65,7 @@ for (const { dir, data } of candidates) {
   if (!item) continue;
   const slug = path.basename(path.dirname(dir)).toLowerCase().replaceAll('.', '-');
   const assets = path.join('src/assets/mods', slug);
+  if (existsSync(`src/content/mods/${slug}.json`)) throw new Error(`Two mods share the name "${slug}": ${dir}`);
   mkdirSync(assets, { recursive: true });
   cpSync(path.join(dir, 'preview.png'), path.join(assets, 'preview.png'));
   // Only the screenshots the Workshop upload uses; the folder may also hold superseded ones.
@@ -72,3 +88,5 @@ for (const { dir, data } of candidates) {
   writeFileSync(`src/content/mods/${slug}.json`, `${JSON.stringify(entry, null, 2)}\n`);
 }
 console.log(`Wrote ${readdirSync('src/content/mods').length} mods (${candidates.length} candidates).`);
+const dropped = previous.filter((id) => !live.has(id));
+if (dropped.length) console.warn(`Dropped since the last run, check these: ${dropped.join(', ')}`);

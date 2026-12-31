@@ -1,0 +1,21 @@
+{
+  "game": "terraria",
+  "workshopId": "3867000427",
+  "publishedAt": "2026-12-31",
+  "zh": {
+    "title": "模组名称本地化",
+    "summary": "让模组列表里的模组名称按游戏语言显示。只改显示，不改模组本身。"
+  },
+  "en": {
+    "title": "Mod Name Localizer",
+    "summary": "Shows the names in your mod list in the game's language. Only what you see changes, not the mods themselves."
+  },
+  "preview": "../../assets/mods/modnamelocalizer/preview.png",
+  "screenshots": [
+    "../../assets/mods/modnamelocalizer/1-mod-list-zh.png",
+    "../../assets/mods/modnamelocalizer/2-mod-info-zh.png",
+    "../../assets/mods/modnamelocalizer/3-mod-list-ru.png",
+    "../../assets/mods/modnamelocalizer/4-mod-manager.png",
+    "../../assets/mods/modnamelocalizer/5-concise-mods-list.png"
+  ]
+}

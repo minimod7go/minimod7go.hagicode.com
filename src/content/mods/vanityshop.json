@@ -1,0 +1,20 @@
+{
+  "game": "terraria",
+  "workshopId": "3865630079",
+  "publishedAt": "2026-12-29",
+  "zh": {
+    "title": "时装商城",
+    "summary": "独立的时装商城界面，用游戏内钱币购买。打开背包后点时装商城按钮。"
+  },
+  "en": {
+    "title": "Vanity Shop",
+    "summary": "A separate shop screen for vanity items, paid with in-game coins. Open the inventory and click Vanity Shop."
+  },
+  "preview": "../../assets/mods/vanityshop/preview.png",
+  "screenshots": [
+    "../../assets/mods/vanityshop/vanityshop-01-sets.png",
+    "../../assets/mods/vanityshop/vanityshop-02-try-on.png",
+    "../../assets/mods/vanityshop/vanityshop-03-cart.png",
+    "../../assets/mods/vanityshop/vanityshop-04-shop-item-rules.png"
+  ]
+}
