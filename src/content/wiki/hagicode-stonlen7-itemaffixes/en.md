@@ -1,6 +1,8 @@
 ## Features
 
 - A new item has a 20% chance of a trait and a 35% chance of a value suffix. Goods brought by story customers get neither.
+- An item can carry up to two prefixes and one suffix: 15% of prefixed items get two, and both take effect. Contradicting pairs never share an item.
+- Affixes come in four tiers (common, uncommon, rare, legendary) with roll shares of 60, 28, 10 and 2.
 - Ice-carved goods melt overnight unless they are in a fridge. Tempting goods have a 25% chance to be stolen each night (a powered alarm stops it) and doomed goods 60%. These three sell for more.
 - Other traits keep burglars away, change the value night by night, raise or cool stolen heat, or make picky buyers take the item.
 - The suffix sets the price. Some origins count only after you inspect the item, and one of them is a forgery.
@@ -9,125 +11,125 @@
 
 ### Prefixes
 
-| Prefix | Effect | Flat sell price |
-| --- | --- | --- |
-| Ice-carved | Melts tonight unless it is in a fridge. | +60% |
-| Tempting | 25% to be stolen each night. A powered alarm protects it. | +20% |
-| Doomed | 60% to be stolen each night. | +50% |
-| Sticky | Burglars and debt collectors leave it. | — |
-| Maturing | +8% value each night, up to +40%. | — |
-| Dusty | -8% value each night, down to -40%. | — |
-| Scorching | Stolen heat starts at 100. | +25% |
-| Cooling | Stolen heat drops three times as fast. (stolen goods only) | — |
-| Coveted | Picky buyers take it too. | — |
-| Brittle | 3% to break when put down. | +40% |
-| Volatile | 2% to burst when picked up. | +50% |
-| Hand-polished | Picked up: 25% for +3% value, up to +30%. Once a day. | — |
-| Chip-prone | Put down: 20% for -4% value, down to -40%. Once a day. | +15% |
-| Fickle | Put down: 25% for value to go 6% up or down, within 30%. Once a day. | — |
-| Clinging | Cannot be thrown in the trash. | +25% |
-| Homing | Thrown in the trash, it is back in storage in the morning. | — |
-| Shady | Cannot go in the display case. | +30% |
-| Delicate | Cannot be packed into a bag or box. | +15% |
-| Rooted | Put on a shelf, it stays there until tomorrow. | +20% |
-| Vendor-proof | Does not fit a vending machine. | +10% |
-| Family-heirloom | Cannot be sold. Pays 5 credits each night. | — |
-| Newly-attached | Cannot be sold on the day you got it. | +20% |
-| Underworld | Only black market buyers take it. | +50% |
-| Upper-class | Only upper level buyers take it. | +40% |
-| Jinxed | Half of all buyers turn it down. | — |
-| Official-issue | +40% to security; the black market will not touch it. | — |
-| Street-issue | +40% to the black market; security will not touch it. | — |
-| Reputable | Selling it earns double faction favour. | — |
-| Infamous | Selling it costs the buyer's faction 2 favour. | +30% |
-| Fixed-price | No haggling for more on a sale that includes it. | +15% |
-| Early-bird | +30% to the day's first customer. | — |
-| Last-call | +30% when nobody else is queued. | — |
-| Gentleman's | +20% to men, -10% to women. | — |
-| Lady's | +20% to women, -10% to men. | — |
-| Aug-ready | +60% to augmented customers. | — |
-| Market-day | +40% on the third day of each week. | — |
-| Rent-chasing | +30% on rent day, -5% otherwise. | — |
-| Rent-day | +40% on rent day. | — |
-| Payday-blues | -20% the day before rent day, +10% otherwise. | — |
-| Gold-eating | Costs 5 credits each night. | +25% |
-| Lucrative | Pays 3 credits each night. | — |
-| Show-off | Each night: +8% in the display case, -4% anywhere else. | — |
-| Shy | Each night: -8% with goods touching it, +8% alone. | — |
-| Sociable | Each night: +5% for each item touching it, up to +20%. | — |
-| Paired | Each night: +30% while touching an item of the same kind. | — |
-| Wall-hugging | Each night: +15% while touching the edge of its space. | — |
-| Settled | +8% for each night in the same spot, up to +40%; moving it resets. | — |
-| Bottom-drawer | Each night: +25% inside a bag or box. | — |
-| Rowdy | Each night one item touching it loses 3% value, down to -30%. | — |
-| Catching | -5%. Each night: 15% that an item touching it without a trait catches this one. | -5% |
-| Trouble-making | Left in the display case overnight: 10% the shop gets vandalized. | — |
-| Tag-along | After an outing: +5% value, up to +25%. Once a day. | — |
-| Signboard | In the display case it draws one more buyer for its kind of goods. | — |
-| Beckoning | In the display case, when the day's first customer arrives: 25% for +4% value, up to +20%. | — |
-| Trendy | In the display case: +1% for each customer, up to +20%. Resets overnight. | — |
-| Cop-shy | In the back room when security arrives: 25% for -6% value, down to -30%. | — |
-| Light-finger | +40%. In the display case: 3% that a leaving customer pockets it. | +40% |
-| Overlooked | In the display case: -2% when a customer leaves without trading, down to -20%. | — |
-| Cheerful | After a sale, off the counter: 15% for +3% value, up to +30%. | — |
-| Stocktaking | In the display case at closing: 20% for +4% value, up to +24%. | — |
-| Lingering | Stolen heat never drops overnight. (stolen goods only) | — |
-| Nondescript | An inspection cannot tell it is stolen. (stolen goods only) | — |
-| Bugged | An inspection that looks at it always knows it is stolen. (stolen goods only) | — |
-| Harbored | Outside the hidden compartment or a smuggler bay, stolen heat rises by 15 each night. (stolen goods only) | — |
+| Prefix | Rarity | Effect | Flat sell price |
+| --- | --- | --- | --- |
+| Ice-carved | Rare | Melts tonight unless it is in a fridge. | +60% |
+| Tempting | Common | 25% to be stolen each night. A powered alarm protects it. | +20% |
+| Doomed | Uncommon | 60% to be stolen each night. | +50% |
+| Sticky | Uncommon | Burglars and debt collectors leave it. | — |
+| Maturing | Uncommon | +8% value each night, up to +40%. | — |
+| Dusty | Common | -8% value each night, down to -40%. | — |
+| Scorching | Common | Stolen heat starts at 100. | +25% |
+| Cooling | Uncommon | Stolen heat drops three times as fast. (stolen goods only) | — |
+| Coveted | Uncommon | Picky buyers take it too. | — |
+| Brittle | Uncommon | 3% to break when put down. | +40% |
+| Volatile | Rare | 2% to burst when picked up. | +50% |
+| Hand-polished | Uncommon | Picked up: 25% for +3% value, up to +30%. Once a day. | — |
+| Chip-prone | Common | Put down: 20% for -4% value, down to -40%. Once a day. | +15% |
+| Fickle | Common | Put down: 25% for value to go 6% up or down, within 30%. Once a day. | — |
+| Clinging | Common | Cannot be thrown in the trash. | +25% |
+| Homing | Common | Thrown in the trash, it is back in storage in the morning. | — |
+| Shady | Uncommon | Cannot go in the display case. | +30% |
+| Delicate | Common | Cannot be packed into a bag or box. | +15% |
+| Rooted | Uncommon | Put on a shelf, it stays there until tomorrow. | +20% |
+| Vendor-proof | Common | Does not fit a vending machine. | +10% |
+| Family-heirloom | Legendary | Cannot be sold. Pays 5 credits each night. | — |
+| Newly-attached | Common | Cannot be sold on the day you got it. | +20% |
+| Underworld | Rare | Only black market buyers take it. | +50% |
+| Upper-class | Rare | Only upper level buyers take it. | +40% |
+| Jinxed | Common | Half of all buyers turn it down. | — |
+| Official-issue | Rare | +40% to security; the black market will not touch it. | — |
+| Street-issue | Rare | +40% to the black market; security will not touch it. | — |
+| Reputable | Legendary | Selling it earns double faction favour. | — |
+| Infamous | Common | Selling it costs the buyer's faction 2 favour. | +30% |
+| Fixed-price | Uncommon | No haggling for more on a sale that includes it. | +15% |
+| Early-bird | Uncommon | +30% to the day's first customer. | — |
+| Last-call | Uncommon | +30% when nobody else is queued. | — |
+| Gentleman's | Common | +20% to men, -10% to women. | — |
+| Lady's | Common | +20% to women, -10% to men. | — |
+| Aug-ready | Rare | +60% to augmented customers. | — |
+| Market-day | Uncommon | +40% on the third day of each week. | — |
+| Rent-chasing | Common | +30% on rent day, -5% otherwise. | — |
+| Rent-day | Uncommon | +40% on rent day. | — |
+| Payday-blues | Common | -20% the day before rent day, +10% otherwise. | — |
+| Gold-eating | Uncommon | Costs 5 credits each night. | +25% |
+| Lucrative | Uncommon | Pays 3 credits each night. | — |
+| Show-off | Uncommon | Each night: +8% in the display case, -4% anywhere else. | — |
+| Shy | Common | Each night: -8% with goods touching it, +8% alone. | — |
+| Sociable | Uncommon | Each night: +5% for each item touching it, up to +20%. | — |
+| Paired | Uncommon | Each night: +30% while touching an item of the same kind. | — |
+| Wall-hugging | Common | Each night: +15% while touching the edge of its space. | — |
+| Settled | Rare | +8% for each night in the same spot, up to +40%; moving it resets. | — |
+| Bottom-drawer | Common | Each night: +25% inside a bag or box. | — |
+| Rowdy | Common | Each night one item touching it loses 3% value, down to -30%. | — |
+| Catching | Common | -5%. Each night: 15% that an item touching it without a trait catches this one. | -5% |
+| Trouble-making | Common | Left in the display case overnight: 10% the shop gets vandalized. | — |
+| Tag-along | Uncommon | After an outing: +5% value, up to +25%. Once a day. | — |
+| Signboard | Legendary | In the display case it draws one more buyer for its kind of goods. | — |
+| Beckoning | Uncommon | In the display case, when the day's first customer arrives: 25% for +4% value, up to +20%. | — |
+| Trendy | Uncommon | In the display case: +1% for each customer, up to +20%. Resets overnight. | — |
+| Cop-shy | Common | In the back room when security arrives: 25% for -6% value, down to -30%. | — |
+| Light-finger | Rare | +40%. In the display case: 3% that a leaving customer pockets it. | +40% |
+| Overlooked | Common | In the display case: -2% when a customer leaves without trading, down to -20%. | — |
+| Cheerful | Uncommon | After a sale, off the counter: 15% for +3% value, up to +30%. | — |
+| Stocktaking | Uncommon | In the display case at closing: 20% for +4% value, up to +24%. | — |
+| Lingering | Common | Stolen heat never drops overnight. (stolen goods only) | — |
+| Nondescript | Legendary | An inspection cannot tell it is stolen. (stolen goods only) | — |
+| Bugged | Common | An inspection that looks at it always knows it is stolen. (stolen goods only) | — |
+| Harbored | Common | Outside the hidden compartment or a smuggler bay, stolen heat rises by 15 each night. (stolen goods only) | — |
 
 ### Line-of-work prefixes
 
 Most appear only once the matching upgrade is unlocked, and only on the matching items.
 
-| Prefix | Effect | Flat sell price |
-| --- | --- | --- |
-| Dividend | +20% from the fourth day of the week to rent day. | — |
-| Bumper-crop | A hydroponic bay: 25% for one more crop at harvest. | — |
-| Leggy | A seed: one more crop, and the crop sells for 20% less. | — |
-| Factory-fresh | +30% until it has been repaired. | +30% |
-| Steady-handed | A reloading press: 20% for one more round from each round pressed. | — |
-| Lucrative-scrap | A ruined machine: 25% for one more material when it is dismantled. | — |
-| Rusted-through | A ruined machine: 25% cheaper; 20% for one material less when it is dismantled. | -25% |
-| Freshwater | A liquid container: its water gets purer each night. | — |
-| Fecund-tank | A fish tank: 25% for one more fry when roe hatches. | — |
-| Meaty | A cage or a blade: 25% for one more cut at butchering. | — |
-| Vintage | A wine or a wine rack: 20% that aging adds 6% value. | — |
-| Uncertain | The magnifier settles it: +25% or -20%, even odds. | — |
-| Best-selling | +30% when sold from a vending machine. | — |
-| Sought-after | Delivered for a marketplace request, it pays 20% more. | — |
-| Deft | A screwdriver: 25% for one more part when it takes a gun apart. | — |
-| Crystal-clear | A water purifier: it purifies far more each time. | — |
-| Prolific | A rat: 25% for one more young in a litter. | — |
-| Full-measure | A chem finisher: 3 more uses from each gunpowder pressing. | — |
-| Frugal | A recycler: 25% for one more material from a night's work. | — |
+| Prefix | Rarity | Effect | Flat sell price |
+| --- | --- | --- | --- |
+| Dividend | Uncommon | +20% from the fourth day of the week to rent day. | — |
+| Bumper-crop | Rare | A hydroponic bay: 25% for one more crop at harvest. | — |
+| Leggy | Common | A seed: one more crop, and the crop sells for 20% less. | — |
+| Factory-fresh | Uncommon | +30% until it has been repaired. | +30% |
+| Steady-handed | Uncommon | A reloading press: 20% for one more round from each round pressed. | — |
+| Lucrative-scrap | Uncommon | A ruined machine: 25% for one more material when it is dismantled. | — |
+| Rusted-through | Common | A ruined machine: 25% cheaper; 20% for one material less when it is dismantled. | -25% |
+| Freshwater | Uncommon | A liquid container: its water gets purer each night. | — |
+| Fecund-tank | Uncommon | A fish tank: 25% for one more fry when roe hatches. | — |
+| Meaty | Uncommon | A cage or a blade: 25% for one more cut at butchering. | — |
+| Vintage | Uncommon | A wine or a wine rack: 20% that aging adds 6% value. | — |
+| Uncertain | Uncommon | The magnifier settles it: +25% or -20%, even odds. | — |
+| Best-selling | Uncommon | +30% when sold from a vending machine. | — |
+| Sought-after | Uncommon | Delivered for a marketplace request, it pays 20% more. | — |
+| Deft | Uncommon | A screwdriver: 25% for one more part when it takes a gun apart. | — |
+| Crystal-clear | Uncommon | A water purifier: it purifies far more each time. | — |
+| Prolific | Rare | A rat: 25% for one more young in a litter. | — |
+| Full-measure | Uncommon | A chem finisher: 3 more uses from each gunpowder pressing. | — |
+| Frugal | Uncommon | A recycler: 25% for one more material from a night's work. | — |
 
 ### Quality suffixes
 
-| Suffix | What it means |
-| --- | --- |
-| Shoddy | Poor work: worth 30% less. |
-| Flawed | Has a flaw: worth 15% less. |
-| Solid | Well made: worth 10% more. |
-| Fine | Good work: worth 20% more. |
-| Masterwork | A master's work: worth 40% more. |
-| Heirloom | A rare heirloom: worth 90% more. |
+| Suffix | Rarity | What it means |
+| --- | --- | --- |
+| Shoddy | Common | Poor work: worth 30% less. |
+| Flawed | Common | Has a flaw: worth 15% less. |
+| Solid | Common | Well made: worth 10% more. |
+| Fine | Uncommon | Good work: worth 20% more. |
+| Masterwork | Rare | A master's work: worth 40% more. |
+| Heirloom | Legendary | A rare heirloom: worth 90% more. |
 
 ### Provenance suffixes
 
-| Suffix | What it means |
-| --- | --- |
-| Street Stall | From a street stall. Once inspected: worth 15% less. |
-| Factory Return | Sent back to the factory once. Once inspected: worth 10% less. |
-| Rat-Gnawed | Rats have been at it. Once inspected: worth 20% less. |
-| Lost Crew | Belonged to a lost crew. Once inspected: worth 10% more. |
-| Master's Signature | Signed by a master. Once inspected: worth 35% more. |
-| Old Earth | Brought from Old Earth. Once inspected: worth 70% more. |
-| Forged Signature | Passes as a Master's Signature until inspected, then: worth 40% less. |
-| Crime Scene | Evidence from a crime scene. Stolen heat at least 50; once inspected: worth 20% less. |
-| Gang-Marked | Carries a gang mark. Stolen heat at least 50; once inspected: worth 5% more. |
-| Museum Theft | Taken from a museum. Stolen heat at least 100; once inspected: worth 100% more. |
-| Army Surplus | Army stock, contraband. Once inspected: worth 30% more. |
+| Suffix | Rarity | What it means |
+| --- | --- | --- |
+| Street Stall | Common | From a street stall. Once inspected: worth 15% less. |
+| Factory Return | Common | Sent back to the factory once. Once inspected: worth 10% less. |
+| Rat-Gnawed | Common | Rats have been at it. Once inspected: worth 20% less. |
+| Lost Crew | Uncommon | Belonged to a lost crew. Once inspected: worth 10% more. |
+| Master's Signature | Rare | Signed by a master. Once inspected: worth 35% more. |
+| Old Earth | Rare | Brought from Old Earth. Once inspected: worth 70% more. |
+| Forged Signature | Rare | Passes as a Master's Signature until inspected, then: worth 40% less. |
+| Crime Scene | Uncommon | Evidence from a crime scene. Stolen heat at least 50; once inspected: worth 20% less. |
+| Gang-Marked | Uncommon | Carries a gang mark. Stolen heat at least 50; once inspected: worth 5% more. |
+| Museum Theft | Legendary | Taken from a museum. Stolen heat at least 100; once inspected: worth 100% more. |
+| Army Surplus | Uncommon | Army stock, contraband. Once inspected: worth 30% more. |
 
 
 <!-- affixes:end -->
