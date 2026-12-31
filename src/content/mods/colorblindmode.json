@@ -1,0 +1,15 @@
+{
+  "game": "isaac",
+  "workshopId": "3866874931",
+  "publishedAt": "2026-12-31",
+  "zh": {
+    "title": "色盲模式",
+    "summary": "给色觉障碍玩家的画面颜色校正滤镜。"
+  },
+  "en": {
+    "title": "Colorblind Mode",
+    "summary": "A color correction filter for color vision deficiency."
+  },
+  "preview": "../../assets/mods/colorblindmode/preview.png",
+  "screenshots": []
+}
