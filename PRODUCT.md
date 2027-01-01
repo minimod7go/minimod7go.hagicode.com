@@ -26,7 +26,7 @@ web
 ## Operating Context
 
 - 模组发布在 Steam 创意工坊，访客到创意工坊订阅。
-- 社区联系方式是 QQ 群 755123281。网站仓库的 GitHub Issues 接收问题反馈。
+- 社区入口是 QQ 群 755123281 和 HagiCode Discord，放在导航和首页模组陈列架上方。网站仓库的 GitHub Issues 接收问题反馈。
 - 中文页面在 `/`，英文页面在 `/en/`。
 
 ## Capabilities and Constraints
