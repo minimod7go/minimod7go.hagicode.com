@@ -173,6 +173,10 @@ Even without a description mod, the pedestal color tells you what rolled: pale b
 
 ## FAQ
 
+### Do status affixes work with Brimstone, lasers, knives and bombs?
+
+Yes. Chance-based status affixes such as Toxic, Searing and Frosty roll at the same chance when these tearless attacks hit, at most once in a short interval per enemy.
+
 ### Does it need REPENTOGON?
 
 No. It only uses the game's own Lua API.
