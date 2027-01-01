@@ -1,0 +1,28 @@
+{
+  "game": "isaac",
+  "workshopId": "3867688661",
+  "publishedAt": "2027-01-01",
+  "zh": {
+    "title": "道具词缀",
+    "summary": "给道具底座加上随机词缀：同一件道具，每次拿到的效果可能都不一样。"
+  },
+  "en": {
+    "title": "Item Affixes",
+    "summary": "Random affixes on item pedestals: the same item can play differently each time."
+  },
+  "preview": "../../assets/mods/itemaffixes/preview.png",
+  "screenshots": [
+    "../../assets/mods/itemaffixes/00_pedestal_tints.png",
+    "../../assets/mods/itemaffixes/01_sad_onion.png",
+    "../../assets/mods/itemaffixes/02_crickets_head.png",
+    "../../assets/mods/itemaffixes/03_brimstone.png",
+    "../../assets/mods/itemaffixes/04_sacred_heart.png",
+    "../../assets/mods/itemaffixes/05_the_bible.png",
+    "../../assets/mods/itemaffixes/06_spoon_bender.png",
+    "../../assets/mods/itemaffixes/07_dr_fetus.png",
+    "../../assets/mods/itemaffixes/09_book_of_belial.png",
+    "../../assets/mods/itemaffixes/10_polyphemus.png",
+    "../../assets/mods/itemaffixes/11_the_d6.png",
+    "../../assets/mods/itemaffixes/12_magic_mushroom.png"
+  ]
+}

@@ -1,9 +1,3 @@
----
-unreleased: true
-title: Item Affixes
-game: isaac
----
-
 ## Features
 
 Item pedestals can roll random affixes: up to two prefixes and one suffix. Prefixes change stats or tears, and suffixes trigger an effect at a certain moment. Both active and passive items can have them.
