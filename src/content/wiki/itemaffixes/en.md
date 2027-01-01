@@ -175,6 +175,8 @@ Item pedestals can roll random affixes: up to two prefixes and one suffix. Prefi
 
 Affix names and effects appear in the item description shown by [External Item Descriptions](https://steamcommunity.com/sharedfiles/filedetails/?id=836319872) (EID), which you subscribe to separately. The multiplayer fork [EID: Online+](https://steamcommunity.com/sharedfiles/filedetails/?id=3769073098) and the older [EID Chinese Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1290363695) (Chinese text only) work too. With none of them installed the affixes still apply, but no text is shown. The game's built-in item descriptions are not supported. They apply once you pick the item up and stop when you lose it. A swapped active item keeps its affixes.
 
+Even without a description mod, the pedestal color tells you what rolled: pale blue for one affix, gold with a slow pulse for two, and pulsing orange with a glow and a one-time sound for three. A pedestal with a negative affix turns red instead. Pedestals are tinted under Curse of the Blind too.
+
 ## FAQ
 
 ### Does it need REPENTOGON?
