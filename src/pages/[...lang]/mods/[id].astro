@@ -1,6 +1,7 @@
 ---
 import { getImage, Image } from 'astro:assets';
 import Lightbox from '../../../components/Lightbox.astro';
+import Stats from '../../../components/Stats.astro';
 import Base from '../../../layouts/Base.astro';
 import { getMods } from '../../../lib/mods';
 import { GAMES, localePaths, UI, workshopUrl, type Locale } from '../../../lib/site';
@@ -35,6 +36,7 @@ const [cover, ...shots] = await Promise.all(
       <p class="mt-4 text-sm text-muted">
         {ui.published} <time datetime={data.publishedAt.toISOString()}>{data.publishedAt.toISOString().slice(0, 10)}</time>
       </p>
+      <Stats workshopId={data.workshopId} locale={locale} class="mt-2" />
       <a href={workshopUrl(data.workshopId)} class="mt-6 inline-block rounded-md bg-sun px-5 py-3 font-bold text-ink">
         {ui.subscribe}
       </a>

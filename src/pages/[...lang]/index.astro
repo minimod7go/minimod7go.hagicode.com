@@ -3,13 +3,15 @@ import { DISCORD_INVITE_URL, QQ_GROUPS } from '@hagicode/hagilight-core/qq-group
 import ModGrid from '../../components/ModGrid.astro';
 import Shelf from '../../components/Shelf.astro';
 import Base from '../../layouts/Base.astro';
-import { getMods } from '../../lib/mods';
+import { bySubscriptions, collectedAt, getMods } from '../../lib/mods';
 import { GAME_IDS, GAMES, href, localePaths, UI, type Locale } from '../../lib/site';
 
 export const getStaticPaths = localePaths;
 const { locale } = Astro.props as { locale: Locale };
 const ui = UI[locale];
-const mods = await getMods();
+const mods = bySubscriptions(await getMods());
+// Beijing date; sv-SE writes it as YYYY-MM-DD.
+const collectedDate = new Date(collectedAt).toLocaleDateString('sv-SE', { timeZone: 'Asia/Shanghai' });
 ---
 
 <Base locale={locale} page="">
@@ -56,7 +58,10 @@ const mods = await getMods();
   </section>
 
   <section class="mt-12">
-    <h2 class="mb-4 text-2xl font-bold">{ui.latest}</h2>
+    <h2 class="mb-4 text-2xl font-bold">{ui.popular}</h2>
+    <p class="-mt-2 mb-4 text-sm text-muted">
+      {ui.statsDate} <time datetime={collectedAt}>{collectedDate}</time>
+    </p>
     <ModGrid mods={mods.slice(0, 6)} locale={locale} />
     <p class="mt-6"><a href={href(locale, 'mods/')} class="text-sun underline underline-offset-4">{ui.allMods}</a></p>
   </section>
