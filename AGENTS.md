@@ -21,6 +21,7 @@ pnpm run sync:mods <模组仓库目录>...
 - 页尾是 `@hagicode/hagilight/Footer`，页头复用它的 HagiCode 链接；对默认链接的改动都在 `src/lib/hagilight.ts`。没有启用 `hagilight()` 集成，它会带来 HagiCode 的访问统计。
 - `src/content/mods/`、`src/assets/mods/`：`scripts/sync-mods.mjs` 生成，脚本每次会先清空这两个目录。
 - `src/content/wiki/<模组 id>/{zh,en}.md`：手写 Wiki，固定三节（功能、使用方法、常见问题；Features、How to use、FAQ），每个收录的模组都要有，`verify` 会检查。以创意工坊线上描述为准。
+- `public/affixes/stonlen/`：物品词条 Wiki 的效果图，和词缀表一起由 `Minimod7go.StonlenMods` 的 `sh scripts/update-affix-wiki.sh` 生成（每次清空重写），不手改。
 - `.github/gh-pages/wrangler.jsonc`：Cloudflare 部署配置，含域名。
 
 ## 约定

@@ -4,17 +4,15 @@
   "publishedAt": "2026-12-31",
   "zh": {
     "title": "物品词条（Beta）",
-    "summary": "新到手的东西可能带着词条：有的过夜就化，有的招贼，有的其实很值钱。"
+    "summary": "每件新货都可能带着一段故事：有的过夜就化，有的招贼上门，有的是假签名，有的在收租日突然值钱。进货从此要多看一眼。"
   },
   "en": {
     "title": "Item Affixes (Beta)",
-    "summary": "Every new item may carry a trait and a value: some melt overnight, some draw thieves, some turn out to be worth a fortune."
+    "summary": "Every new item may come with a story: one melts overnight, one draws thieves, one carries a forged signature, one is suddenly worth more on rent day. Look twice before you stock up."
   },
   "preview": "../../assets/mods/hagicode-stonlen7-itemaffixes/preview.png",
   "screenshots": [
-    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-01-colors.png",
-    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-02-ice.png",
-    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-03-origin.png",
-    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-04-report.png"
+    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-09-showcase.png",
+    "../../assets/mods/hagicode-stonlen7-itemaffixes/item-affixes-10-shop.png"
   ]
 }

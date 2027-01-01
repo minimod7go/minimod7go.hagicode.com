@@ -11,125 +11,125 @@
 
 ### Prefixes
 
-| Prefix | Rarity | Effect | Flat sell price |
-| --- | --- | --- | --- |
-| Ice-carved | Rare | Melts tonight unless it is in a fridge. | +60% |
-| Tempting | Common | 25% to be stolen each night. A powered alarm protects it. | +20% |
-| Doomed | Uncommon | 60% to be stolen each night. | +50% |
-| Sticky | Uncommon | Burglars and debt collectors leave it. | — |
-| Maturing | Uncommon | +8% value each night, up to +40%. | — |
-| Dusty | Common | -8% value each night, down to -40%. | — |
-| Scorching | Common | Stolen heat starts at 100. | +25% |
-| Cooling | Uncommon | Stolen heat drops three times as fast. (stolen goods only) | — |
-| Coveted | Uncommon | Picky buyers take it too. | — |
-| Brittle | Uncommon | 3% to break when put down. | +40% |
-| Volatile | Rare | 2% to burst when picked up. | +50% |
-| Hand-polished | Uncommon | Picked up: 25% for +3% value, up to +30%. Once a day. | — |
-| Chip-prone | Common | Put down: 20% for -4% value, down to -40%. Once a day. | +15% |
-| Fickle | Common | Put down: 25% for value to go 6% up or down, within 30%. Once a day. | — |
-| Clinging | Common | Cannot be thrown in the trash. | +25% |
-| Homing | Common | Thrown in the trash, it is back in storage in the morning. | — |
-| Shady | Uncommon | Cannot go in the display case. | +30% |
-| Delicate | Common | Cannot be packed into a bag or box. | +15% |
-| Rooted | Uncommon | Put on a shelf, it stays there until tomorrow. | +20% |
-| Vendor-proof | Common | Does not fit a vending machine. | +10% |
-| Family-heirloom | Legendary | Cannot be sold. Pays 5 credits each night. | — |
-| Newly-attached | Common | Cannot be sold on the day you got it. | +20% |
-| Underworld | Rare | Only black market buyers take it. | +50% |
-| Upper-class | Rare | Only upper level buyers take it. | +40% |
-| Jinxed | Common | Half of all buyers turn it down. | — |
-| Official-issue | Rare | +40% to security; the black market will not touch it. | — |
-| Street-issue | Rare | +40% to the black market; security will not touch it. | — |
-| Reputable | Legendary | Selling it earns double faction favour. | — |
-| Infamous | Common | Selling it costs the buyer's faction 2 favour. | +30% |
-| Fixed-price | Uncommon | No haggling for more on a sale that includes it. | +15% |
-| Early-bird | Uncommon | +30% to the day's first customer. | — |
-| Last-call | Uncommon | +30% when nobody else is queued. | — |
-| Gentleman's | Common | +20% to men, -10% to women. | — |
-| Lady's | Common | +20% to women, -10% to men. | — |
-| Aug-ready | Rare | +60% to augmented customers. | — |
-| Market-day | Uncommon | +40% on the third day of each week. | — |
-| Rent-chasing | Common | +30% on rent day, -5% otherwise. | — |
-| Rent-day | Uncommon | +40% on rent day. | — |
-| Payday-blues | Common | -20% the day before rent day, +10% otherwise. | — |
-| Gold-eating | Uncommon | Costs 5 credits each night. | +25% |
-| Lucrative | Uncommon | Pays 3 credits each night. | — |
-| Show-off | Uncommon | Each night: +8% in the display case, -4% anywhere else. | — |
-| Shy | Common | Each night: -8% with goods touching it, +8% alone. | — |
-| Sociable | Uncommon | Each night: +5% for each item touching it, up to +20%. | — |
-| Paired | Uncommon | Each night: +30% while touching an item of the same kind. | — |
-| Wall-hugging | Common | Each night: +15% while touching the edge of its space. | — |
-| Settled | Rare | +8% for each night in the same spot, up to +40%; moving it resets. | — |
-| Bottom-drawer | Common | Each night: +25% inside a bag or box. | — |
-| Rowdy | Common | Each night one item touching it loses 3% value, down to -30%. | — |
-| Catching | Common | -5%. Each night: 15% that an item touching it without a trait catches this one. | -5% |
-| Trouble-making | Common | Left in the display case overnight: 10% the shop gets vandalized. | — |
-| Tag-along | Uncommon | After an outing: +5% value, up to +25%. Once a day. | — |
-| Signboard | Legendary | In the display case it draws one more buyer for its kind of goods. | — |
-| Beckoning | Uncommon | In the display case, when the day's first customer arrives: 25% for +4% value, up to +20%. | — |
-| Trendy | Uncommon | In the display case: +1% for each customer, up to +20%. Resets overnight. | — |
-| Cop-shy | Common | In the back room when security arrives: 25% for -6% value, down to -30%. | — |
-| Light-finger | Rare | +40%. In the display case: 3% that a leaving customer pockets it. | +40% |
-| Overlooked | Common | In the display case: -2% when a customer leaves without trading, down to -20%. | — |
-| Cheerful | Uncommon | After a sale, off the counter: 15% for +3% value, up to +30%. | — |
-| Stocktaking | Uncommon | In the display case at closing: 20% for +4% value, up to +24%. | — |
-| Lingering | Common | Stolen heat never drops overnight. (stolen goods only) | — |
-| Nondescript | Legendary | An inspection cannot tell it is stolen. (stolen goods only) | — |
-| Bugged | Common | An inspection that looks at it always knows it is stolen. (stolen goods only) | — |
-| Harbored | Common | Outside the hidden compartment or a smuggler bay, stolen heat rises by 15 each night. (stolen goods only) | — |
+| Look | Prefix | Rarity | Effect | Flat sell price |
+| --- | --- | --- | --- | --- |
+| <img src="/affixes/stonlen/prefix-ice.gif" alt="Ice-carved" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Ice-carved | Rare | Melts tonight unless it is in a fridge. | +60% |
+| <img src="/affixes/stonlen/prefix-thief.png" alt="Tempting" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Tempting | Common | 25% to be stolen each night. A powered alarm protects it. | +20% |
+| <img src="/affixes/stonlen/prefix-doomed.gif" alt="Doomed" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Doomed | Uncommon | 60% to be stolen each night. | +50% |
+| <img src="/affixes/stonlen/prefix-sticky.gif" alt="Sticky" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Sticky | Uncommon | Burglars and debt collectors leave it. | — |
+| <img src="/affixes/stonlen/prefix-aging.gif" alt="Maturing" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Maturing | Uncommon | +8% value each night, up to +40%. | — |
+| <img src="/affixes/stonlen/prefix-dusty.png" alt="Dusty" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Dusty | Common | -8% value each night, down to -40%. | — |
+| <img src="/affixes/stonlen/prefix-hot.png" alt="Scorching" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Scorching | Common | Stolen heat starts at 100. | +25% |
+| <img src="/affixes/stonlen/prefix-laundered.gif" alt="Cooling" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Cooling | Uncommon | Stolen heat drops three times as fast. (stolen goods only) | — |
+| <img src="/affixes/stonlen/prefix-popular.gif" alt="Coveted" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Coveted | Uncommon | Picky buyers take it too. | — |
+| <img src="/affixes/stonlen/prefix-brittle.gif" alt="Brittle" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Brittle | Uncommon | 3% to break when put down. | +40% |
+| <img src="/affixes/stonlen/prefix-volatile.gif" alt="Volatile" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Volatile | Rare | 2% to burst when picked up. | +50% |
+| <img src="/affixes/stonlen/prefix-polished.gif" alt="Hand-polished" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Hand-polished | Uncommon | Picked up: 25% for +3% value, up to +30%. Once a day. | — |
+| <img src="/affixes/stonlen/prefix-chipped.png" alt="Chip-prone" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Chip-prone | Common | Put down: 20% for -4% value, down to -40%. Once a day. | +15% |
+| <img src="/affixes/stonlen/prefix-fickle.png" alt="Fickle" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Fickle | Common | Put down: 25% for value to go 6% up or down, within 30%. Once a day. | — |
+| <img src="/affixes/stonlen/prefix-clingy.png" alt="Clinging" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Clinging | Common | Cannot be thrown in the trash. | +25% |
+| <img src="/affixes/stonlen/prefix-homing.png" alt="Homing" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Homing | Common | Thrown in the trash, it is back in storage in the morning. | — |
+| <img src="/affixes/stonlen/prefix-shady.gif" alt="Shady" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Shady | Uncommon | Cannot go in the display case. | +30% |
+| <img src="/affixes/stonlen/prefix-delicate.png" alt="Delicate" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Delicate | Common | Cannot be packed into a bag or box. | +15% |
+| <img src="/affixes/stonlen/prefix-rooted.gif" alt="Rooted" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Rooted | Uncommon | Put on a shelf, it stays there until tomorrow. | +20% |
+| <img src="/affixes/stonlen/prefix-unvendable.png" alt="Vendor-proof" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Vendor-proof | Common | Does not fit a vending machine. | +10% |
+| <img src="/affixes/stonlen/prefix-family.gif" alt="Family-heirloom" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Family-heirloom | Legendary | Cannot be sold. Pays 5 credits each night. | — |
+| <img src="/affixes/stonlen/prefix-attached.png" alt="Newly-attached" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Newly-attached | Common | Cannot be sold on the day you got it. | +20% |
+| <img src="/affixes/stonlen/prefix-underworld.gif" alt="Underworld" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Underworld | Rare | Only black market buyers take it. | +50% |
+| <img src="/affixes/stonlen/prefix-posh.gif" alt="Upper-class" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Upper-class | Rare | Only upper level buyers take it. | +40% |
+| <img src="/affixes/stonlen/prefix-jinxed.png" alt="Jinxed" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Jinxed | Common | Half of all buyers turn it down. | — |
+| <img src="/affixes/stonlen/prefix-official.gif" alt="Official-issue" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Official-issue | Rare | +40% to security; the black market will not touch it. | — |
+| <img src="/affixes/stonlen/prefix-street.gif" alt="Street-issue" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Street-issue | Rare | +40% to the black market; security will not touch it. | — |
+| <img src="/affixes/stonlen/prefix-reputable.gif" alt="Reputable" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Reputable | Legendary | Selling it earns double faction favour. | — |
+| <img src="/affixes/stonlen/prefix-infamous.png" alt="Infamous" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Infamous | Common | Selling it costs the buyer's faction 2 favour. | +30% |
+| <img src="/affixes/stonlen/prefix-firm.gif" alt="Fixed-price" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Fixed-price | Uncommon | No haggling for more on a sale that includes it. | +15% |
+| <img src="/affixes/stonlen/prefix-opener.gif" alt="Early-bird" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Early-bird | Uncommon | +30% to the day's first customer. | — |
+| <img src="/affixes/stonlen/prefix-closer.gif" alt="Last-call" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Last-call | Uncommon | +30% when nobody else is queued. | — |
+| <img src="/affixes/stonlen/prefix-gents.png" alt="Gentleman's" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Gentleman's | Common | +20% to men, -10% to women. | — |
+| <img src="/affixes/stonlen/prefix-ladies.png" alt="Lady's" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Lady's | Common | +20% to women, -10% to men. | — |
+| <img src="/affixes/stonlen/prefix-augfit.gif" alt="Aug-ready" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Aug-ready | Rare | +60% to augmented customers. | — |
+| <img src="/affixes/stonlen/prefix-market.gif" alt="Market-day" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Market-day | Uncommon | +40% on the third day of each week. | — |
+| <img src="/affixes/stonlen/prefix-dunning.png" alt="Rent-chasing" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Rent-chasing | Common | +30% on rent day, -5% otherwise. | — |
+| <img src="/affixes/stonlen/prefix-rentday.gif" alt="Rent-day" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Rent-day | Uncommon | +40% on rent day. | — |
+| <img src="/affixes/stonlen/prefix-moonlight.png" alt="Payday-blues" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Payday-blues | Common | -20% the day before rent day, +10% otherwise. | — |
+| <img src="/affixes/stonlen/prefix-greedy.gif" alt="Gold-eating" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Gold-eating | Uncommon | Costs 5 credits each night. | +25% |
+| <img src="/affixes/stonlen/prefix-lucrative.gif" alt="Lucrative" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Lucrative | Uncommon | Pays 3 credits each night. | — |
+| <img src="/affixes/stonlen/prefix-showoff.gif" alt="Show-off" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Show-off | Uncommon | Each night: +8% in the display case, -4% anywhere else. | — |
+| <img src="/affixes/stonlen/prefix-shy.png" alt="Shy" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Shy | Common | Each night: -8% with goods touching it, +8% alone. | — |
+| <img src="/affixes/stonlen/prefix-social.gif" alt="Sociable" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Sociable | Uncommon | Each night: +5% for each item touching it, up to +20%. | — |
+| <img src="/affixes/stonlen/prefix-paired.gif" alt="Paired" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Paired | Uncommon | Each night: +30% while touching an item of the same kind. | — |
+| <img src="/affixes/stonlen/prefix-walled.png" alt="Wall-hugging" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Wall-hugging | Common | Each night: +15% while touching the edge of its space. | — |
+| <img src="/affixes/stonlen/prefix-settled.gif" alt="Settled" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Settled | Rare | +8% for each night in the same spot, up to +40%; moving it resets. | — |
+| <img src="/affixes/stonlen/prefix-buried.png" alt="Bottom-drawer" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Bottom-drawer | Common | Each night: +25% inside a bag or box. | — |
+| <img src="/affixes/stonlen/prefix-noisy.png" alt="Rowdy" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Rowdy | Common | Each night one item touching it loses 3% value, down to -30%. | — |
+| <img src="/affixes/stonlen/prefix-catching.png" alt="Catching" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Catching | Common | -5%. Each night: 15% that an item touching it without a trait catches this one. | -5% |
+| <img src="/affixes/stonlen/prefix-troublemaker.png" alt="Trouble-making" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Trouble-making | Common | Left in the display case overnight: 10% the shop gets vandalized. | — |
+| <img src="/affixes/stonlen/prefix-sidekick.gif" alt="Tag-along" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Tag-along | Uncommon | After an outing: +5% value, up to +25%. Once a day. | — |
+| <img src="/affixes/stonlen/prefix-signboard.gif" alt="Signboard" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Signboard | Legendary | In the display case it draws one more buyer for its kind of goods. | — |
+| <img src="/affixes/stonlen/prefix-beckoning.gif" alt="Beckoning" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Beckoning | Uncommon | In the display case, when the day's first customer arrives: 25% for +4% value, up to +20%. | — |
+| <img src="/affixes/stonlen/prefix-trendy.gif" alt="Trendy" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Trendy | Uncommon | In the display case: +1% for each customer, up to +20%. Resets overnight. | — |
+| <img src="/affixes/stonlen/prefix-timid.png" alt="Cop-shy" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Cop-shy | Common | In the back room when security arrives: 25% for -6% value, down to -30%. | — |
+| <img src="/affixes/stonlen/prefix-tempter.gif" alt="Light-finger" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Light-finger | Rare | +40%. In the display case: 3% that a leaving customer pockets it. | +40% |
+| <img src="/affixes/stonlen/prefix-shunned.png" alt="Overlooked" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Overlooked | Common | In the display case: -2% when a customer leaves without trading, down to -20%. | — |
+| <img src="/affixes/stonlen/prefix-festive.gif" alt="Cheerful" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Cheerful | Uncommon | After a sale, off the counter: 15% for +3% value, up to +30%. | — |
+| <img src="/affixes/stonlen/prefix-stocktaking.gif" alt="Stocktaking" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Stocktaking | Uncommon | In the display case at closing: 20% for +4% value, up to +24%. | — |
+| <img src="/affixes/stonlen/prefix-stubborn.png" alt="Lingering" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Lingering | Common | Stolen heat never drops overnight. (stolen goods only) | — |
+| <img src="/affixes/stonlen/prefix-plain.gif" alt="Nondescript" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Nondescript | Legendary | An inspection cannot tell it is stolen. (stolen goods only) | — |
+| <img src="/affixes/stonlen/prefix-tracked.png" alt="Bugged" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Bugged | Common | An inspection that looks at it always knows it is stolen. (stolen goods only) | — |
+| <img src="/affixes/stonlen/prefix-harbored.png" alt="Harbored" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Harbored | Common | Outside the hidden compartment or a smuggler bay, stolen heat rises by 15 each night. (stolen goods only) | — |
 
 ### Line-of-work prefixes
 
 Most appear only once the matching upgrade is unlocked, and only on the matching items.
 
-| Prefix | Rarity | Effect | Flat sell price |
-| --- | --- | --- | --- |
-| Dividend | Uncommon | +20% from the fourth day of the week to rent day. | — |
-| Bumper-crop | Rare | A hydroponic bay: 25% for one more crop at harvest. | — |
-| Leggy | Common | A seed: one more crop, and the crop sells for 20% less. | — |
-| Factory-fresh | Uncommon | +30% until it has been repaired. | +30% |
-| Steady-handed | Uncommon | A reloading press: 20% for one more round from each round pressed. | — |
-| Lucrative-scrap | Uncommon | A ruined machine: 25% for one more material when it is dismantled. | — |
-| Rusted-through | Common | A ruined machine: 25% cheaper; 20% for one material less when it is dismantled. | -25% |
-| Freshwater | Uncommon | A liquid container: its water gets purer each night. | — |
-| Fecund-tank | Uncommon | A fish tank: 25% for one more fry when roe hatches. | — |
-| Meaty | Uncommon | A cage or a blade: 25% for one more cut at butchering. | — |
-| Vintage | Uncommon | A wine or a wine rack: 20% that aging adds 6% value. | — |
-| Uncertain | Uncommon | The magnifier settles it: +25% or -20%, even odds. | — |
-| Best-selling | Uncommon | +30% when sold from a vending machine. | — |
-| Sought-after | Uncommon | Delivered for a marketplace request, it pays 20% more. | — |
-| Deft | Uncommon | A screwdriver: 25% for one more part when it takes a gun apart. | — |
-| Crystal-clear | Uncommon | A water purifier: it purifies far more each time. | — |
-| Prolific | Rare | A rat: 25% for one more young in a litter. | — |
-| Full-measure | Uncommon | A chem finisher: 3 more uses from each gunpowder pressing. | — |
-| Frugal | Uncommon | A recycler: 25% for one more material from a night's work. | — |
+| Look | Prefix | Rarity | Effect | Flat sell price |
+| --- | --- | --- | --- | --- |
+| <img src="/affixes/stonlen/prefix-dividend.gif" alt="Dividend" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Dividend | Uncommon | +20% from the fourth day of the week to rent day. | — |
+| <img src="/affixes/stonlen/prefix-bumper.gif" alt="Bumper-crop" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Bumper-crop | Rare | A hydroponic bay: 25% for one more crop at harvest. | — |
+| <img src="/affixes/stonlen/prefix-leggy.png" alt="Leggy" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Leggy | Common | A seed: one more crop, and the crop sells for 20% less. | — |
+| <img src="/affixes/stonlen/prefix-factory.gif" alt="Factory-fresh" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Factory-fresh | Uncommon | +30% until it has been repaired. | +30% |
+| <img src="/affixes/stonlen/prefix-steady.gif" alt="Steady-handed" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Steady-handed | Uncommon | A reloading press: 20% for one more round from each round pressed. | — |
+| <img src="/affixes/stonlen/prefix-juicy.gif" alt="Lucrative-scrap" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Lucrative-scrap | Uncommon | A ruined machine: 25% for one more material when it is dismantled. | — |
+| <img src="/affixes/stonlen/prefix-rusted.png" alt="Rusted-through" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Rusted-through | Common | A ruined machine: 25% cheaper; 20% for one material less when it is dismantled. | -25% |
+| <img src="/affixes/stonlen/prefix-living.gif" alt="Freshwater" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Freshwater | Uncommon | A liquid container: its water gets purer each night. | — |
+| <img src="/affixes/stonlen/prefix-roe.gif" alt="Fecund-tank" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Fecund-tank | Uncommon | A fish tank: 25% for one more fry when roe hatches. | — |
+| <img src="/affixes/stonlen/prefix-plump.gif" alt="Meaty" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Meaty | Uncommon | A cage or a blade: 25% for one more cut at butchering. | — |
+| <img src="/affixes/stonlen/prefix-vintage.gif" alt="Vintage" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Vintage | Uncommon | A wine or a wine rack: 20% that aging adds 6% value. | — |
+| <img src="/affixes/stonlen/prefix-dubious.gif" alt="Uncertain" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Uncertain | Uncommon | The magnifier settles it: +25% or -20%, even odds. | — |
+| <img src="/affixes/stonlen/prefix-bestseller.gif" alt="Best-selling" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Best-selling | Uncommon | +30% when sold from a vending machine. | — |
+| <img src="/affixes/stonlen/prefix-sought.gif" alt="Sought-after" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Sought-after | Uncommon | Delivered for a marketplace request, it pays 20% more. | — |
+| <img src="/affixes/stonlen/prefix-deft.gif" alt="Deft" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Deft | Uncommon | A screwdriver: 25% for one more part when it takes a gun apart. | — |
+| <img src="/affixes/stonlen/prefix-limpid.gif" alt="Crystal-clear" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Crystal-clear | Uncommon | A water purifier: it purifies far more each time. | — |
+| <img src="/affixes/stonlen/prefix-prolific.gif" alt="Prolific" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Prolific | Rare | A rat: 25% for one more young in a litter. | — |
+| <img src="/affixes/stonlen/prefix-heaped.gif" alt="Full-measure" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Full-measure | Uncommon | A chem finisher: 3 more uses from each gunpowder pressing. | — |
+| <img src="/affixes/stonlen/prefix-thrifty.gif" alt="Frugal" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Frugal | Uncommon | A recycler: 25% for one more material from a night's work. | — |
 
 ### Quality suffixes
 
-| Suffix | Rarity | What it means |
-| --- | --- | --- |
-| Shoddy | Common | Poor work: worth 30% less. |
-| Flawed | Common | Has a flaw: worth 15% less. |
-| Solid | Common | Well made: worth 10% more. |
-| Fine | Uncommon | Good work: worth 20% more. |
-| Masterwork | Rare | A master's work: worth 40% more. |
-| Heirloom | Legendary | A rare heirloom: worth 90% more. |
+| Mark | Suffix | Rarity | What it means |
+| --- | --- | --- | --- |
+| <img src="/affixes/stonlen/suffix-shoddy.png" alt="Shoddy" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Shoddy | Common | Poor work: worth 30% less. |
+| <img src="/affixes/stonlen/suffix-flawed.png" alt="Flawed" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Flawed | Common | Has a flaw: worth 15% less. |
+| <img src="/affixes/stonlen/suffix-solid.png" alt="Solid" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Solid | Common | Well made: worth 10% more. |
+| <img src="/affixes/stonlen/suffix-fine.png" alt="Fine" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Fine | Uncommon | Good work: worth 20% more. |
+| <img src="/affixes/stonlen/suffix-master.png" alt="Masterwork" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Masterwork | Rare | A master's work: worth 40% more. |
+| <img src="/affixes/stonlen/suffix-heirloom.png" alt="Heirloom" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Heirloom | Legendary | A rare heirloom: worth 90% more. |
 
 ### Provenance suffixes
 
-| Suffix | Rarity | What it means |
-| --- | --- | --- |
-| Street Stall | Common | From a street stall. Once inspected: worth 15% less. |
-| Factory Return | Common | Sent back to the factory once. Once inspected: worth 10% less. |
-| Rat-Gnawed | Common | Rats have been at it. Once inspected: worth 20% less. |
-| Lost Crew | Uncommon | Belonged to a lost crew. Once inspected: worth 10% more. |
-| Master's Signature | Rare | Signed by a master. Once inspected: worth 35% more. |
-| Old Earth | Rare | Brought from Old Earth. Once inspected: worth 70% more. |
-| Forged Signature | Rare | Passes as a Master's Signature until inspected, then: worth 40% less. |
-| Crime Scene | Uncommon | Evidence from a crime scene. Stolen heat at least 50; once inspected: worth 20% less. |
-| Gang-Marked | Uncommon | Carries a gang mark. Stolen heat at least 50; once inspected: worth 5% more. |
-| Museum Theft | Legendary | Taken from a museum. Stolen heat at least 100; once inspected: worth 100% more. |
-| Army Surplus | Uncommon | Army stock, contraband. Once inspected: worth 30% more. |
+| Mark | Suffix | Rarity | What it means |
+| --- | --- | --- | --- |
+| <img src="/affixes/stonlen/suffix-stall.png" alt="Street Stall" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Street Stall | Common | From a street stall. Once inspected: worth 15% less. |
+| <img src="/affixes/stonlen/suffix-return.png" alt="Factory Return" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Factory Return | Common | Sent back to the factory once. Once inspected: worth 10% less. |
+| <img src="/affixes/stonlen/suffix-gnawed.png" alt="Rat-Gnawed" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Rat-Gnawed | Common | Rats have been at it. Once inspected: worth 20% less. |
+| <img src="/affixes/stonlen/suffix-crew.png" alt="Lost Crew" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Lost Crew | Uncommon | Belonged to a lost crew. Once inspected: worth 10% more. |
+| <img src="/affixes/stonlen/suffix-signed.png" alt="Master's Signature" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Master's Signature | Rare | Signed by a master. Once inspected: worth 35% more. |
+| <img src="/affixes/stonlen/suffix-earth.png" alt="Old Earth" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Old Earth | Rare | Brought from Old Earth. Once inspected: worth 70% more. |
+| <img src="/affixes/stonlen/suffix-forged.png" alt="Forged Signature" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Forged Signature | Rare | Passes as a Master's Signature until inspected, then: worth 40% less. |
+| <img src="/affixes/stonlen/suffix-crime.png" alt="Crime Scene" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Crime Scene | Uncommon | Evidence from a crime scene. Stolen heat at least 50; once inspected: worth 20% less. |
+| <img src="/affixes/stonlen/suffix-gang.png" alt="Gang-Marked" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Gang-Marked | Uncommon | Carries a gang mark. Stolen heat at least 50; once inspected: worth 5% more. |
+| <img src="/affixes/stonlen/suffix-museum.png" alt="Museum Theft" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Museum Theft | Legendary | Taken from a museum. Stolen heat at least 100; once inspected: worth 100% more. |
+| <img src="/affixes/stonlen/suffix-army.png" alt="Army Surplus" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | Army Surplus | Uncommon | Army stock, contraband. Once inspected: worth 30% more. |
 
 
 <!-- affixes:end -->
@@ -140,7 +140,8 @@ There is nothing to set up.
 
 - Hover an item to read its trait.
 - Use the magnifying glass on it to reveal a hidden origin.
-- The small square in the corner shows the suffix: green for gain, red for loss, gold for rich, white for not inspected yet. Each trait also has its own color.
+- Each prefix has its own icon in the item's bottom-left corner and an outline in its own color that follows the item's shape; uncommon and rarer prefixes also animate inside the item.
+- The mark in the bottom-right corner is the suffix: up triangle for gain, down triangle for loss, diamond for a big gain, box for not inspected yet.
 
 ## FAQ
 

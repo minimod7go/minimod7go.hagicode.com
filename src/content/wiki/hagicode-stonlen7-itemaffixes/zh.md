@@ -11,125 +11,125 @@
 
 ### 前缀
 
-| 前缀 | 稀有度 | 效果 | 固定卖价 |
-| --- | --- | --- | --- |
-| 冰雕的 | 稀有 | 今晚融化，放进冰箱可以保住。 | +60% |
-| 招贼的 | 普通 | 每晚 25% 被偷，警报器通电时可以拦住。 | +20% |
-| 必丢的 | 少见 | 每晚 60% 被偷。 | +50% |
-| 黏手的 | 少见 | 不会被盗贼和讨债的拿走。 | — |
-| 陈酿的 | 少见 | 每过一夜价值 +8%，最多 +40%。 | — |
-| 吃灰的 | 普通 | 每过一夜价值 -8%，最多 -40%。 | — |
-| 烫手的 | 普通 | 赃物热度直接到 100。 | +25% |
-| 洗得白的 | 少见 | 赃物热度每晚下降的量是平时的 3 倍。（只出现在赃物上） | — |
-| 抢手的 | 少见 | 挑剔的买家也肯收。 | — |
-| 易碎的 | 少见 | 放下时 3% 碎掉。 | +40% |
-| 暴脾气的 | 稀有 | 拿起时 2% 炸掉。 | +50% |
-| 盘得亮的 | 少见 | 拿起时 25% 升值 3%，最多 +30%。每天一次。 | — |
-| 怕磕的 | 普通 | 放下时 20% 掉价 4%，最多 -40%。每天一次。 | +15% |
-| 看手气的 | 普通 | 放下时 25% 涨跌 6%，上下不超过 30%。每天一次。 | — |
-| 赖着的 | 普通 | 丢不进垃圾桶。 | +25% |
-| 认床的 | 普通 | 扔进垃圾桶，早上会自己回到后房。 | — |
-| 见不得人的 | 少见 | 放不进展示柜。 | +30% |
-| 娇贵的 | 普通 | 装不进包和箱子。 | +15% |
-| 生根的 | 少见 | 摆上货架后，当天拿不下来。 | +20% |
-| 嫌售货机的 | 普通 | 放不进自动售货机。 | +10% |
-| 传家的 | 传说 | 不能卖。每晚进账 5 信用点。 | — |
-| 认主的 | 普通 | 到手当天不能卖。 | +20% |
-| 黑道的 | 稀有 | 只有黑市客人收。 | +50% |
-| 上层的 | 稀有 | 只有上层客人收。 | +40% |
-| 晦气的 | 普通 | 一半的买家拒收。 | — |
-| 官家的 | 稀有 | 卖给安保客人 +40%，黑市客人不收。 | — |
-| 道上的 | 稀有 | 卖给黑市客人 +40%，安保客人不收。 | — |
-| 体面的 | 传说 | 卖出时派系声望收益加倍。 | — |
-| 招骂的 | 普通 | 卖出时买家派系声望 -2。 | +30% |
-| 一口价的 | 少见 | 有它在柜台上时不能抬价。 | +15% |
-| 开门红的 | 少见 | 卖给当天第一位客人 +30%。 | — |
-| 压轴的 | 少见 | 后面没有排队的客人时 +30%。 | — |
-| 绅士款的 | 普通 | 男客人 +20%，女客人 -10%。 | — |
-| 闺阁款的 | 普通 | 女客人 +20%，男客人 -10%。 | — |
-| 义体适配的 | 稀有 | 义体客人 +60%。 | — |
-| 赶集的 | 少见 | 每周第三天 +40%。 | — |
-| 催租的 | 普通 | 收租日 +30%，其他日子 -5%。 | — |
-| 收租日的 | 少见 | 收租日 +40%。 | — |
-| 月光的 | 普通 | 收租日前一天 -20%，其余日子 +10%。 | — |
-| 吞金的 | 少见 | 每晚扣 5 信用点保管费。 | +25% |
-| 生财的 | 少见 | 每晚进账 3 信用点。 | — |
-| 爱现的 | 少见 | 每晚结算：在展示柜 +8%，在别处 -4%。 | — |
-| 怕生的 | 普通 | 每晚结算：贴着别的货 -8%，单独放 +8%。 | — |
-| 恋群的 | 少见 | 每晚结算：每贴着一件货 +5%，最多 +20%。 | — |
-| 成对的 | 少见 | 每晚结算：贴着同类物品时 +30%。 | — |
-| 靠墙的 | 普通 | 每晚结算：贴着所在空间的边缘时 +15%。 | — |
-| 安家的 | 稀有 | 每在原位多过一夜 +8%，最多 +40%，挪动清零。 | — |
-| 压箱底的 | 普通 | 每晚结算：在包或箱子里时 +25%。 | — |
-| 闹腾的 | 普通 | 每晚让贴着它的一件货掉价 3%，最多 -30%。 | — |
-| 传染的 | 普通 | -5%。每晚 15%：贴着它的无前缀物品也染上。 | -5% |
-| 惹事的 | 普通 | 过夜时放在展示柜：10% 招来打砸。 | — |
-| 跟班的 | 少见 | 外出回店后 +5%，最多 +25%。每天一次。 | — |
-| 招牌的 | 传说 | 放在展示柜时，多招来一位买这类货的客人。 | — |
-| 招财的 | 少见 | 放在展示柜，当天首位客人到店时：25% 升值 4%，最多 +20%。 | — |
-| 人气的 | 少见 | 放在展示柜：每来一位客人 +1%，最多 +20%，过夜清零。 | — |
-| 怕官的 | 普通 | 安保客人到店时放在库房：25% 掉价 6%，最多 -30%。 | — |
-| 招手贼的 | 稀有 | +40%。放在展示柜：客人离开时 3% 被顺走。 | +40% |
-| 受冷落的 | 普通 | 放在展示柜：客人没成交就走时掉价 2%，最多 -20%。 | — |
-| 沾喜气的 | 少见 | 卖出一单后，不在柜台上的它：15% 升值 3%，最多 +30%。 | — |
-| 打烊盘点的 | 少见 | 关门时放在展示柜：20% 升值 4%，最多 +24%。 | — |
-| 冷不掉的 | 普通 | 赃物热度过夜不下降。（只出现在赃物上） | — |
-| 不起眼的 | 传说 | 治安检查查不出它是赃物。（只出现在赃物上） | — |
-| 带追踪器的 | 普通 | 治安检查只要查到它，必定认出是赃物。（只出现在赃物上） | — |
-| 窝藏的 | 普通 | 不放在隐藏格或走私舱时，赃物热度每晚 +15。（只出现在赃物上） | — |
+| 效果图 | 前缀 | 稀有度 | 效果 | 固定卖价 |
+| --- | --- | --- | --- | --- |
+| <img src="/affixes/stonlen/prefix-ice.gif" alt="冰雕的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 冰雕的 | 稀有 | 今晚融化，放进冰箱可以保住。 | +60% |
+| <img src="/affixes/stonlen/prefix-thief.png" alt="招贼的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 招贼的 | 普通 | 每晚 25% 被偷，警报器通电时可以拦住。 | +20% |
+| <img src="/affixes/stonlen/prefix-doomed.gif" alt="必丢的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 必丢的 | 少见 | 每晚 60% 被偷。 | +50% |
+| <img src="/affixes/stonlen/prefix-sticky.gif" alt="黏手的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 黏手的 | 少见 | 不会被盗贼和讨债的拿走。 | — |
+| <img src="/affixes/stonlen/prefix-aging.gif" alt="陈酿的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 陈酿的 | 少见 | 每过一夜价值 +8%，最多 +40%。 | — |
+| <img src="/affixes/stonlen/prefix-dusty.png" alt="吃灰的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 吃灰的 | 普通 | 每过一夜价值 -8%，最多 -40%。 | — |
+| <img src="/affixes/stonlen/prefix-hot.png" alt="烫手的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 烫手的 | 普通 | 赃物热度直接到 100。 | +25% |
+| <img src="/affixes/stonlen/prefix-laundered.gif" alt="洗得白的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 洗得白的 | 少见 | 赃物热度每晚下降的量是平时的 3 倍。（只出现在赃物上） | — |
+| <img src="/affixes/stonlen/prefix-popular.gif" alt="抢手的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 抢手的 | 少见 | 挑剔的买家也肯收。 | — |
+| <img src="/affixes/stonlen/prefix-brittle.gif" alt="易碎的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 易碎的 | 少见 | 放下时 3% 碎掉。 | +40% |
+| <img src="/affixes/stonlen/prefix-volatile.gif" alt="暴脾气的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 暴脾气的 | 稀有 | 拿起时 2% 炸掉。 | +50% |
+| <img src="/affixes/stonlen/prefix-polished.gif" alt="盘得亮的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 盘得亮的 | 少见 | 拿起时 25% 升值 3%，最多 +30%。每天一次。 | — |
+| <img src="/affixes/stonlen/prefix-chipped.png" alt="怕磕的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 怕磕的 | 普通 | 放下时 20% 掉价 4%，最多 -40%。每天一次。 | +15% |
+| <img src="/affixes/stonlen/prefix-fickle.png" alt="看手气的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 看手气的 | 普通 | 放下时 25% 涨跌 6%，上下不超过 30%。每天一次。 | — |
+| <img src="/affixes/stonlen/prefix-clingy.png" alt="赖着的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 赖着的 | 普通 | 丢不进垃圾桶。 | +25% |
+| <img src="/affixes/stonlen/prefix-homing.png" alt="认床的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 认床的 | 普通 | 扔进垃圾桶，早上会自己回到后房。 | — |
+| <img src="/affixes/stonlen/prefix-shady.gif" alt="见不得人的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 见不得人的 | 少见 | 放不进展示柜。 | +30% |
+| <img src="/affixes/stonlen/prefix-delicate.png" alt="娇贵的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 娇贵的 | 普通 | 装不进包和箱子。 | +15% |
+| <img src="/affixes/stonlen/prefix-rooted.gif" alt="生根的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 生根的 | 少见 | 摆上货架后，当天拿不下来。 | +20% |
+| <img src="/affixes/stonlen/prefix-unvendable.png" alt="嫌售货机的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 嫌售货机的 | 普通 | 放不进自动售货机。 | +10% |
+| <img src="/affixes/stonlen/prefix-family.gif" alt="传家的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 传家的 | 传说 | 不能卖。每晚进账 5 信用点。 | — |
+| <img src="/affixes/stonlen/prefix-attached.png" alt="认主的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 认主的 | 普通 | 到手当天不能卖。 | +20% |
+| <img src="/affixes/stonlen/prefix-underworld.gif" alt="黑道的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 黑道的 | 稀有 | 只有黑市客人收。 | +50% |
+| <img src="/affixes/stonlen/prefix-posh.gif" alt="上层的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 上层的 | 稀有 | 只有上层客人收。 | +40% |
+| <img src="/affixes/stonlen/prefix-jinxed.png" alt="晦气的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 晦气的 | 普通 | 一半的买家拒收。 | — |
+| <img src="/affixes/stonlen/prefix-official.gif" alt="官家的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 官家的 | 稀有 | 卖给安保客人 +40%，黑市客人不收。 | — |
+| <img src="/affixes/stonlen/prefix-street.gif" alt="道上的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 道上的 | 稀有 | 卖给黑市客人 +40%，安保客人不收。 | — |
+| <img src="/affixes/stonlen/prefix-reputable.gif" alt="体面的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 体面的 | 传说 | 卖出时派系声望收益加倍。 | — |
+| <img src="/affixes/stonlen/prefix-infamous.png" alt="招骂的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 招骂的 | 普通 | 卖出时买家派系声望 -2。 | +30% |
+| <img src="/affixes/stonlen/prefix-firm.gif" alt="一口价的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 一口价的 | 少见 | 有它在柜台上时不能抬价。 | +15% |
+| <img src="/affixes/stonlen/prefix-opener.gif" alt="开门红的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 开门红的 | 少见 | 卖给当天第一位客人 +30%。 | — |
+| <img src="/affixes/stonlen/prefix-closer.gif" alt="压轴的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 压轴的 | 少见 | 后面没有排队的客人时 +30%。 | — |
+| <img src="/affixes/stonlen/prefix-gents.png" alt="绅士款的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 绅士款的 | 普通 | 男客人 +20%，女客人 -10%。 | — |
+| <img src="/affixes/stonlen/prefix-ladies.png" alt="闺阁款的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 闺阁款的 | 普通 | 女客人 +20%，男客人 -10%。 | — |
+| <img src="/affixes/stonlen/prefix-augfit.gif" alt="义体适配的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 义体适配的 | 稀有 | 义体客人 +60%。 | — |
+| <img src="/affixes/stonlen/prefix-market.gif" alt="赶集的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 赶集的 | 少见 | 每周第三天 +40%。 | — |
+| <img src="/affixes/stonlen/prefix-dunning.png" alt="催租的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 催租的 | 普通 | 收租日 +30%，其他日子 -5%。 | — |
+| <img src="/affixes/stonlen/prefix-rentday.gif" alt="收租日的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 收租日的 | 少见 | 收租日 +40%。 | — |
+| <img src="/affixes/stonlen/prefix-moonlight.png" alt="月光的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 月光的 | 普通 | 收租日前一天 -20%，其余日子 +10%。 | — |
+| <img src="/affixes/stonlen/prefix-greedy.gif" alt="吞金的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 吞金的 | 少见 | 每晚扣 5 信用点保管费。 | +25% |
+| <img src="/affixes/stonlen/prefix-lucrative.gif" alt="生财的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 生财的 | 少见 | 每晚进账 3 信用点。 | — |
+| <img src="/affixes/stonlen/prefix-showoff.gif" alt="爱现的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 爱现的 | 少见 | 每晚结算：在展示柜 +8%，在别处 -4%。 | — |
+| <img src="/affixes/stonlen/prefix-shy.png" alt="怕生的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 怕生的 | 普通 | 每晚结算：贴着别的货 -8%，单独放 +8%。 | — |
+| <img src="/affixes/stonlen/prefix-social.gif" alt="恋群的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 恋群的 | 少见 | 每晚结算：每贴着一件货 +5%，最多 +20%。 | — |
+| <img src="/affixes/stonlen/prefix-paired.gif" alt="成对的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 成对的 | 少见 | 每晚结算：贴着同类物品时 +30%。 | — |
+| <img src="/affixes/stonlen/prefix-walled.png" alt="靠墙的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 靠墙的 | 普通 | 每晚结算：贴着所在空间的边缘时 +15%。 | — |
+| <img src="/affixes/stonlen/prefix-settled.gif" alt="安家的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 安家的 | 稀有 | 每在原位多过一夜 +8%，最多 +40%，挪动清零。 | — |
+| <img src="/affixes/stonlen/prefix-buried.png" alt="压箱底的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 压箱底的 | 普通 | 每晚结算：在包或箱子里时 +25%。 | — |
+| <img src="/affixes/stonlen/prefix-noisy.png" alt="闹腾的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 闹腾的 | 普通 | 每晚让贴着它的一件货掉价 3%，最多 -30%。 | — |
+| <img src="/affixes/stonlen/prefix-catching.png" alt="传染的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 传染的 | 普通 | -5%。每晚 15%：贴着它的无前缀物品也染上。 | -5% |
+| <img src="/affixes/stonlen/prefix-troublemaker.png" alt="惹事的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 惹事的 | 普通 | 过夜时放在展示柜：10% 招来打砸。 | — |
+| <img src="/affixes/stonlen/prefix-sidekick.gif" alt="跟班的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 跟班的 | 少见 | 外出回店后 +5%，最多 +25%。每天一次。 | — |
+| <img src="/affixes/stonlen/prefix-signboard.gif" alt="招牌的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 招牌的 | 传说 | 放在展示柜时，多招来一位买这类货的客人。 | — |
+| <img src="/affixes/stonlen/prefix-beckoning.gif" alt="招财的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 招财的 | 少见 | 放在展示柜，当天首位客人到店时：25% 升值 4%，最多 +20%。 | — |
+| <img src="/affixes/stonlen/prefix-trendy.gif" alt="人气的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 人气的 | 少见 | 放在展示柜：每来一位客人 +1%，最多 +20%，过夜清零。 | — |
+| <img src="/affixes/stonlen/prefix-timid.png" alt="怕官的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 怕官的 | 普通 | 安保客人到店时放在库房：25% 掉价 6%，最多 -30%。 | — |
+| <img src="/affixes/stonlen/prefix-tempter.gif" alt="招手贼的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 招手贼的 | 稀有 | +40%。放在展示柜：客人离开时 3% 被顺走。 | +40% |
+| <img src="/affixes/stonlen/prefix-shunned.png" alt="受冷落的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 受冷落的 | 普通 | 放在展示柜：客人没成交就走时掉价 2%，最多 -20%。 | — |
+| <img src="/affixes/stonlen/prefix-festive.gif" alt="沾喜气的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 沾喜气的 | 少见 | 卖出一单后，不在柜台上的它：15% 升值 3%，最多 +30%。 | — |
+| <img src="/affixes/stonlen/prefix-stocktaking.gif" alt="打烊盘点的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 打烊盘点的 | 少见 | 关门时放在展示柜：20% 升值 4%，最多 +24%。 | — |
+| <img src="/affixes/stonlen/prefix-stubborn.png" alt="冷不掉的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 冷不掉的 | 普通 | 赃物热度过夜不下降。（只出现在赃物上） | — |
+| <img src="/affixes/stonlen/prefix-plain.gif" alt="不起眼的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 不起眼的 | 传说 | 治安检查查不出它是赃物。（只出现在赃物上） | — |
+| <img src="/affixes/stonlen/prefix-tracked.png" alt="带追踪器的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 带追踪器的 | 普通 | 治安检查只要查到它，必定认出是赃物。（只出现在赃物上） | — |
+| <img src="/affixes/stonlen/prefix-harbored.png" alt="窝藏的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 窝藏的 | 普通 | 不放在隐藏格或走私舱时，赃物热度每晚 +15。（只出现在赃物上） | — |
 
 ### 行业前缀
 
 大多要解锁对应的升级才会出现，并且只出现在对应的物品上。
 
-| 前缀 | 稀有度 | 效果 | 固定卖价 |
-| --- | --- | --- | --- |
-| 分红的 | 少见 | 每周第四天到收租日 +20%。 | — |
-| 丰收的 | 稀有 | 水培机：收获时 25% 多收一份。 | — |
-| 徒长的 | 普通 | 种子：产量 +1，收成卖价 -20%。 | — |
-| 原厂的 | 少见 | 没修过时卖价 +30%，修过就不再是原厂的。 | +30% |
-| 手稳的 | 少见 | 复装机：每压一发，20% 多出一发。 | — |
-| 有油水的 | 少见 | 报废机器：拆解时 25% 多出一份材料。 | — |
-| 锈死的 | 普通 | 报废机器：价格 -25%，拆解时 20% 少一份材料。 | -25% |
-| 活水的 | 少见 | 盛水容器：每晚水的纯度略升。 | — |
-| 多籽的 | 少见 | 鱼缸：鱼卵孵化时 25% 多一条鱼苗。 | — |
-| 肥壮的 | 少见 | 笼子或刀：宰杀时 25% 多一份肉。 | — |
-| 好年份的 | 少见 | 酒或酒架：陈酿时 20% 额外升值 6%。 | — |
-| 说不准的 | 少见 | 用放大镜鉴定时一锤定音：一半 +25%，一半 -20%。 | — |
-| 畅销的 | 少见 | 从自动售货机卖出时 +30%。 | — |
-| 紧俏的 | 少见 | 交付市场委托时报酬 +20%。 | — |
-| 巧手的 | 少见 | 螺丝刀：拆枪时 25% 多出一个枪械零件。 | — |
-| 清冽的 | 少见 | 净水器：每次净化掉的杂质多得多。 | — |
-| 多子的 | 稀有 | 鼠：生崽时 25% 多一只。 | — |
-| 足量的 | 少见 | 压片机：每次压制火药多出 3 份用量。 | — |
-| 省料的 | 少见 | 回收机：过夜回收时 25% 多出一份材料。 | — |
+| 效果图 | 前缀 | 稀有度 | 效果 | 固定卖价 |
+| --- | --- | --- | --- | --- |
+| <img src="/affixes/stonlen/prefix-dividend.gif" alt="分红的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 分红的 | 少见 | 每周第四天到收租日 +20%。 | — |
+| <img src="/affixes/stonlen/prefix-bumper.gif" alt="丰收的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 丰收的 | 稀有 | 水培机：收获时 25% 多收一份。 | — |
+| <img src="/affixes/stonlen/prefix-leggy.png" alt="徒长的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 徒长的 | 普通 | 种子：产量 +1，收成卖价 -20%。 | — |
+| <img src="/affixes/stonlen/prefix-factory.gif" alt="原厂的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 原厂的 | 少见 | 没修过时卖价 +30%，修过就不再是原厂的。 | +30% |
+| <img src="/affixes/stonlen/prefix-steady.gif" alt="手稳的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 手稳的 | 少见 | 复装机：每压一发，20% 多出一发。 | — |
+| <img src="/affixes/stonlen/prefix-juicy.gif" alt="有油水的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 有油水的 | 少见 | 报废机器：拆解时 25% 多出一份材料。 | — |
+| <img src="/affixes/stonlen/prefix-rusted.png" alt="锈死的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 锈死的 | 普通 | 报废机器：价格 -25%，拆解时 20% 少一份材料。 | -25% |
+| <img src="/affixes/stonlen/prefix-living.gif" alt="活水的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 活水的 | 少见 | 盛水容器：每晚水的纯度略升。 | — |
+| <img src="/affixes/stonlen/prefix-roe.gif" alt="多籽的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 多籽的 | 少见 | 鱼缸：鱼卵孵化时 25% 多一条鱼苗。 | — |
+| <img src="/affixes/stonlen/prefix-plump.gif" alt="肥壮的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 肥壮的 | 少见 | 笼子或刀：宰杀时 25% 多一份肉。 | — |
+| <img src="/affixes/stonlen/prefix-vintage.gif" alt="好年份的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 好年份的 | 少见 | 酒或酒架：陈酿时 20% 额外升值 6%。 | — |
+| <img src="/affixes/stonlen/prefix-dubious.gif" alt="说不准的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 说不准的 | 少见 | 用放大镜鉴定时一锤定音：一半 +25%，一半 -20%。 | — |
+| <img src="/affixes/stonlen/prefix-bestseller.gif" alt="畅销的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 畅销的 | 少见 | 从自动售货机卖出时 +30%。 | — |
+| <img src="/affixes/stonlen/prefix-sought.gif" alt="紧俏的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 紧俏的 | 少见 | 交付市场委托时报酬 +20%。 | — |
+| <img src="/affixes/stonlen/prefix-deft.gif" alt="巧手的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 巧手的 | 少见 | 螺丝刀：拆枪时 25% 多出一个枪械零件。 | — |
+| <img src="/affixes/stonlen/prefix-limpid.gif" alt="清冽的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 清冽的 | 少见 | 净水器：每次净化掉的杂质多得多。 | — |
+| <img src="/affixes/stonlen/prefix-prolific.gif" alt="多子的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 多子的 | 稀有 | 鼠：生崽时 25% 多一只。 | — |
+| <img src="/affixes/stonlen/prefix-heaped.gif" alt="足量的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 足量的 | 少见 | 压片机：每次压制火药多出 3 份用量。 | — |
+| <img src="/affixes/stonlen/prefix-thrifty.gif" alt="省料的" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 省料的 | 少见 | 回收机：过夜回收时 25% 多出一份材料。 | — |
 
 ### 品质后缀
 
-| 后缀 | 稀有度 | 说明 |
-| --- | --- | --- |
-| 粗劣 | 普通 | 做工低劣，价值 -30%。 |
-| 瑕疵 | 普通 | 带有瑕疵，价值 -15%。 |
-| 扎实 | 普通 | 做工扎实，价值 +10%。 |
-| 精良 | 少见 | 做工精良，价值 +20%。 |
-| 大师级 | 稀有 | 大师手笔，价值 +40%。 |
-| 传世 | 传说 | 难得的传世品，价值 +90%。 |
+| 记号 | 后缀 | 稀有度 | 说明 |
+| --- | --- | --- | --- |
+| <img src="/affixes/stonlen/suffix-shoddy.png" alt="粗劣" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 粗劣 | 普通 | 做工低劣，价值 -30%。 |
+| <img src="/affixes/stonlen/suffix-flawed.png" alt="瑕疵" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 瑕疵 | 普通 | 带有瑕疵，价值 -15%。 |
+| <img src="/affixes/stonlen/suffix-solid.png" alt="扎实" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 扎实 | 普通 | 做工扎实，价值 +10%。 |
+| <img src="/affixes/stonlen/suffix-fine.png" alt="精良" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 精良 | 少见 | 做工精良，价值 +20%。 |
+| <img src="/affixes/stonlen/suffix-master.png" alt="大师级" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 大师级 | 稀有 | 大师手笔，价值 +40%。 |
+| <img src="/affixes/stonlen/suffix-heirloom.png" alt="传世" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 传世 | 传说 | 难得的传世品，价值 +90%。 |
 
 ### 来历后缀
 
-| 后缀 | 稀有度 | 说明 |
-| --- | --- | --- |
-| 地摊货 | 普通 | 地摊上淘来的。鉴定后价值 -15%。 |
-| 返厂件 | 普通 | 返过厂的货。鉴定后价值 -10%。 |
-| 鼠啃过 | 普通 | 被老鼠啃过。鉴定后价值 -20%。 |
-| 船员遗物 | 少见 | 失事船员的遗物。鉴定后价值 +10%。 |
-| 名匠签名 | 稀有 | 带名匠签名。鉴定后价值 +35%。 |
-| 旧地球 | 稀有 | 来自旧地球。鉴定后价值 +70%。 |
-| 仿签名 | 稀有 | 鉴定前冒充“名匠签名”，鉴定后价值 -40%。 |
-| 凶案证物 | 少见 | 凶案现场的证物。赃物热度至少 50，鉴定后价值 -20%。 |
-| 帮派记号 | 少见 | 带帮派记号。赃物热度至少 50，鉴定后价值 +5%。 |
-| 馆藏失物 | 传说 | 馆藏失物。赃物热度至少 100，鉴定后价值 +100%。 |
-| 军方流出 | 少见 | 军方流出的违禁品。鉴定后价值 +30%。 |
+| 记号 | 后缀 | 稀有度 | 说明 |
+| --- | --- | --- | --- |
+| <img src="/affixes/stonlen/suffix-stall.png" alt="地摊货" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 地摊货 | 普通 | 地摊上淘来的。鉴定后价值 -15%。 |
+| <img src="/affixes/stonlen/suffix-return.png" alt="返厂件" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 返厂件 | 普通 | 返过厂的货。鉴定后价值 -10%。 |
+| <img src="/affixes/stonlen/suffix-gnawed.png" alt="鼠啃过" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 鼠啃过 | 普通 | 被老鼠啃过。鉴定后价值 -20%。 |
+| <img src="/affixes/stonlen/suffix-crew.png" alt="船员遗物" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 船员遗物 | 少见 | 失事船员的遗物。鉴定后价值 +10%。 |
+| <img src="/affixes/stonlen/suffix-signed.png" alt="名匠签名" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 名匠签名 | 稀有 | 带名匠签名。鉴定后价值 +35%。 |
+| <img src="/affixes/stonlen/suffix-earth.png" alt="旧地球" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 旧地球 | 稀有 | 来自旧地球。鉴定后价值 +70%。 |
+| <img src="/affixes/stonlen/suffix-forged.png" alt="仿签名" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 仿签名 | 稀有 | 鉴定前冒充“名匠签名”，鉴定后价值 -40%。 |
+| <img src="/affixes/stonlen/suffix-crime.png" alt="凶案证物" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 凶案证物 | 少见 | 凶案现场的证物。赃物热度至少 50，鉴定后价值 -20%。 |
+| <img src="/affixes/stonlen/suffix-gang.png" alt="帮派记号" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 帮派记号 | 少见 | 带帮派记号。赃物热度至少 50，鉴定后价值 +5%。 |
+| <img src="/affixes/stonlen/suffix-museum.png" alt="馆藏失物" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 馆藏失物 | 传说 | 馆藏失物。赃物热度至少 100，鉴定后价值 +100%。 |
+| <img src="/affixes/stonlen/suffix-army.png" alt="军方流出" width="44" height="108" loading="lazy" style="image-rendering: pixelated; max-width: none"> | 军方流出 | 少见 | 军方流出的违禁品。鉴定后价值 +30%。 |
 
 
 <!-- affixes:end -->
@@ -140,7 +140,8 @@
 
 - 鼠标悬停在物品上查看词条。
 - 用放大镜点物品，揭示隐藏的来历。
-- 物品角上的小色块表示后缀：绿色增值，红色贬值，金色高价，白色待鉴定。每种前缀另有自己的颜色。
+- 每种前缀在物品左下角有自己的图标，并沿物品形状描一圈专属颜色的轮廓；少见及以上的前缀在物品内部还有动效。
+- 右下角记号表示后缀：上三角增值，下三角贬值，菱形大幅增值，方框待鉴定。
 
 ## 常见问题
 
