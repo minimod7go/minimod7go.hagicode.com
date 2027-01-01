@@ -35,6 +35,7 @@ web
 - 模组的基础信息（标题、摘要、预览图、截图、发布日期）由 `scripts/sync-mods.mjs` 从公开的创意工坊条目生成，不手改。
 - Wiki 允许手写内容，例如使用说明和常见问题（在 `src/content/wiki/`，每个模组中英各一页）。手写内容和生成内容要分开存放，因为同步脚本每次会清空 `src/content/mods/` 和 `src/assets/mods/`。
 - 仓库是公开的，模组源码仓库不是。手写内容只写可以公开的信息。
+- 节省流量：页面图片（含动图）一律用 AVIF。
 - 静态网站：Astro、Tailwind CSS、TypeScript，经 `gh-pages` 分支发布到 Cloudflare。
 - 尚未确定：Wiki 是否需要更多类型的内容、是否需要搜索。
 

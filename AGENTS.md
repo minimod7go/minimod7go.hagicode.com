@@ -29,5 +29,6 @@ pnpm run sync:mods <模组仓库目录>...
 - 模组列表只收录已在创意工坊公开的模组。模组基础信息由 `sync:mods` 生成，不手改。
 - 未发布的模组可以先放 Wiki（2026-12-31 用户决定）：两页的 frontmatter 写 `unreleased: true`、`title`、`game`，页面在 `/wiki/<模组 id>/`，链接在模组列表页底部。发布并收录后，同一份内容显示在模组详情页。
 - 允许手写 Wiki 内容（使用说明、常见问题等）。只写核实过、可以公开的事，并放在 `src/content/mods/` 和 `src/assets/mods/` 之外。
+- 页面图片一律用 AVIF，动图用动画 AVIF（2026-12-31 用户决定，节省流量）。`astro:assets` 的 `Image`、`getImage` 要写 `format`；放进 `public/` 的图片先转好。例外：浏览器图标和 `og:image` 用 PNG，HagiLight 页尾头像沿用组件自带的 WebP。`verify` 只检查 `<img>` 的 `src`，CSS 背景图等要自己注意。
 - 产品定位和长期约束见 [PRODUCT.md](PRODUCT.md)。
 - Git：工作流形态 `local-hub-source`。在 `main` 上提交，`git push origin main` 到 NAS；`.gitea/workflows/sync-main.yml` 快进同步到 GitHub。不直接推送 GitHub，不强制推送。`gh-pages` 由 GitHub Actions 生成，不手改。
