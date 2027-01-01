@@ -10,7 +10,7 @@ const { locale } = Astro.props as { locale: Locale };
 const ui = UI[locale];
 const shots = await Promise.all(
   (await getMods()).flatMap((mod) =>
-    mod.data.screenshots.map(async (image) => ({ image, mod, full: await getImage({ src: image, quality: 90 }) })),
+    mod.data.screenshots.map(async (image) => ({ image, mod, full: await getImage({ src: image, format: 'avif', quality: 75 }) })),
   ),
 );
 ---
@@ -29,7 +29,7 @@ const shots = await Promise.all(
           aria-label={`${ui.enlarge}: ${mod.data[locale].title}`}
           class="block cursor-zoom-in"
         >
-          <Image src={image} alt="" width={600} class="aspect-video w-full rounded-lg border border-line bg-panel object-contain transition-colors hover:border-sun" />
+          <Image src={image} format="avif" alt="" width={600} class="aspect-video w-full rounded-lg border border-line bg-panel object-contain transition-colors hover:border-sun" />
         </a>
         <a href={href(locale, `mods/${mod.id}/`)} class="mt-1 block text-sm text-muted hover:text-sun">{mod.data[locale].title}</a>
       </li>

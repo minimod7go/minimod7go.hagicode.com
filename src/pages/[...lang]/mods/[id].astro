@@ -19,14 +19,14 @@ const { data } = mod;
 const wiki = await getEntry('wiki', `${mod.id}/${locale}`);
 const Wiki = wiki && (await render(wiki)).Content;
 const [cover, ...shots] = await Promise.all(
-  [data.preview, ...data.screenshots].map((src) => getImage({ src, quality: 90 })),
+  [data.preview, ...data.screenshots].map((src) => getImage({ src, format: 'avif', quality: 75 })),
 );
 ---
 
 <Base locale={locale} page={`mods/${mod.id}/`} title={data[locale].title} description={data[locale].summary}>
   <div class="grid gap-8 md:grid-cols-2">
     <a href={cover.src} data-zoom data-caption={data[locale].title} aria-label={`${ui.enlarge}: ${data[locale].title}`} class="block cursor-zoom-in self-start">
-      <Image src={data.preview} alt="" width={800} loading="eager" class="w-full rounded-lg border border-line" />
+      <Image src={data.preview} format="avif" alt="" width={800} loading="eager" class="w-full rounded-lg border border-line" />
     </a>
     <div>
       <p class="text-sm text-muted">{GAMES[data.game][locale]}</p>
@@ -46,7 +46,7 @@ const [cover, ...shots] = await Promise.all(
       <div class="grid gap-4 sm:grid-cols-2">
         {data.screenshots.map((shot, i) => (
           <a href={shots[i].src} data-zoom data-caption={data[locale].title} aria-label={`${ui.enlarge}: ${data[locale].title} ${i + 1}`} class="block cursor-zoom-in self-start">
-            <Image src={shot} alt="" width={800} class="w-full rounded-lg border border-line transition-colors hover:border-sun" />
+            <Image src={shot} format="avif" alt="" width={800} class="w-full rounded-lg border border-line transition-colors hover:border-sun" />
           </a>
         ))}
       </div>

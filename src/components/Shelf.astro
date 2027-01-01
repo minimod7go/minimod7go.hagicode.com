@@ -14,7 +14,7 @@ const covers = await Promise.all(
   mods.map(async ({ id, data }) => ({
     id,
     data,
-    image: await getImage({ src: data.preview, height: 640, width: Math.round((640 * data.preview.width) / data.preview.height) }),
+    image: await getImage({ src: data.preview, format: 'avif', height: 640, width: Math.round((640 * data.preview.width) / data.preview.height) }),
   })),
 );
 ---

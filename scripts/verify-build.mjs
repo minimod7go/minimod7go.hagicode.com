@@ -20,6 +20,13 @@ for (const file of globSync('dist/**/*.html')) {
     if (!existsSync(target)) problems.push(`${file}: broken link ${link}`);
   }
 }
+// Pictures on our pages are AVIF, to save traffic. The favicon and og:image stay PNG.
+for (const file of globSync('dist/**/*.html')) {
+  for (const [, src] of readFileSync(file, 'utf8').matchAll(/<img\b[^>]*?\ssrc="([^"]+\.(?:png|jpe?g|gif|webp))"/g)) {
+    // HagiLight's footer avatar comes from the package as WebP; it is no larger than its AVIF.
+    if (!src.startsWith('/_astro/avatar.')) problems.push(`${file}: not AVIF: ${src}`);
+  }
+}
 // Every listed mod has a wiki: a pair of pages with the same three sections.
 const SECTIONS = { zh: ['功能', '使用方法', '常见问题'], en: ['Features', 'How to use', 'FAQ'] };
 for (const id of mods) if (!wikis.includes(id)) problems.push(`mod without a wiki: ${id}`);

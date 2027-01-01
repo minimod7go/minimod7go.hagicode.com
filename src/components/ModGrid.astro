@@ -19,7 +19,7 @@ const { mods, locale } = Astro.props;
         class="flex h-full flex-col overflow-hidden rounded-lg border border-line bg-panel transition-colors hover:border-sun"
       >
         {/* Covers are 1:1 or 16:9, so they are fitted into one frame instead of cropped. */}
-        <Image src={data.preview} alt="" width={600} class="aspect-[4/3] w-full bg-ink object-contain" />
+        <Image src={data.preview} format="avif" alt="" width={600} class="aspect-[4/3] w-full bg-ink object-contain" />
         <div class="p-4">
           <p class="text-xs text-muted">{GAMES[data.game][locale]}</p>
           <h3 class="mt-1 font-bold">{data[locale].title}</h3>
