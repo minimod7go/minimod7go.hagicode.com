@@ -1,0 +1,31 @@
+---
+// 未发布模组的 Wiki。模组公开并收录后，同一份内容改在模组详情页显示。
+import Base from '../../../layouts/Base.astro';
+import { getMods, getPreviewWikis } from '../../../lib/mods';
+import { GAMES, localePaths, type Locale } from '../../../lib/site';
+import { render, type CollectionEntry } from 'astro:content';
+
+export async function getStaticPaths() {
+  const mods = await getMods();
+  const paths = [];
+  for (const { props } of localePaths()) {
+    for (const wiki of await getPreviewWikis(props.locale, mods)) {
+      const id = wiki.id.split('/')[0];
+      paths.push({ params: { lang: props.locale === 'zh' ? undefined : props.locale, id }, props: { ...props, id, wiki } });
+    }
+  }
+  return paths;
+}
+
+const { locale, id, wiki } = Astro.props as { locale: Locale; id: string; wiki: CollectionEntry<'wiki'> };
+const { title, game } = wiki.data;
+const { Content } = await render(wiki);
+const notice = { zh: '这个模组还没有发布到创意工坊，内容可能变化。', en: 'This mod is not on the Steam Workshop yet, and the details may change.' };
+---
+
+<Base locale={locale} page={`wiki/${id}/`} title={title}>
+  {game && <p class="text-sm text-muted">{GAMES[game][locale]}</p>}
+  <h1 class="mt-1 text-3xl font-black">{title}</h1>
+  <p class="mt-4 rounded-md border border-line bg-panel px-4 py-3 text-sm">{notice[locale]}</p>
+  <article class="wiki mt-12"><Content /></article>
+</Base>

@@ -21,6 +21,14 @@ const mods = defineCollection({
 });
 
 // Hand-written pages: src/content/wiki/<mod id>/{zh,en}.md. Kept apart from the directories sync:mods clears.
-const wiki = defineCollection({ loader: glob({ pattern: '*/{zh,en}.md', base: './src/content/wiki' }) });
+// A mod that is not on the Workshop yet has no file in `mods`: its pages set `unreleased`, `title` and `game`.
+const wiki = defineCollection({
+  loader: glob({ pattern: '*/{zh,en}.md', base: './src/content/wiki' }),
+  schema: z.object({
+    unreleased: z.boolean().optional(),
+    title: z.string().min(1).optional(),
+    game: z.enum(GAME_IDS).optional(),
+  }),
+});
 
 export const collections = { mods, wiki };
