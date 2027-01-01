@@ -11,6 +11,7 @@
     "check": "astro check",
     "verify": "pnpm run check && pnpm run build && node scripts/verify-build.mjs",
     "sync:mods": "node scripts/sync-mods.mjs",
+    "sync:stats": "node scripts/sync-stats.mjs",
     "check:registry": "node scripts/check-registry-neutrality.mjs",
     "test:registry": "node --test scripts/check-registry-neutrality.node-test.mjs"
   },
