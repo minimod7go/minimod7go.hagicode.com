@@ -1,3 +1,5 @@
+import { QQ_GROUPS } from '@hagicode/hagilight-core/qq-group';
+
 // Site-wide text and data. Chinese is served at /, English at /en/.
 export const LOCALES = ['zh', 'en'] as const;
 export type Locale = (typeof LOCALES)[number];
@@ -42,7 +44,11 @@ export const UI = {
       '我们给自己在玩的游戏做模组，发布在 Steam 创意工坊。',
       '模组源码仓库不公开；打包、发布模组用的工具和规范公开在 GitHub 上。',
     ],
-    qq: 'QQ群：755123281',
+    qq: `QQ 群：${QQ_GROUPS.mods.number}`,
+    qqGroup: 'QQ 群',
+    community: '加入社区',
+    joinQq: '加入 QQ 群',
+    joinDiscord: '加入 Discord',
     shelf: '模组陈列架',
     shelfHint: '模组封面陈列架，拖动或用左右方向键翻看',
     previous: '上一个模组',
@@ -77,7 +83,11 @@ export const UI = {
       'We make mods for the games we play and publish them on the Steam Workshop.',
       'The mod source repositories are private. The tools and specs we use to package and publish mods are public on GitHub.',
     ],
-    qq: 'QQ group: 755123281',
+    qq: `QQ group: ${QQ_GROUPS.mods.number}`,
+    qqGroup: 'QQ group',
+    community: 'Join the community',
+    joinQq: 'Join QQ group',
+    joinDiscord: 'Join Discord',
     shelf: 'Mod shelf',
     shelfHint: 'Shelf of mod covers. Drag, or use the left and right arrow keys.',
     previous: 'Previous mod',

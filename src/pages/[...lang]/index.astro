@@ -1,4 +1,5 @@
 ---
+import { DISCORD_INVITE_URL, QQ_GROUPS } from '@hagicode/hagilight-core/qq-group';
 import ModGrid from '../../components/ModGrid.astro';
 import Shelf from '../../components/Shelf.astro';
 import Base from '../../layouts/Base.astro';
@@ -15,6 +16,24 @@ const mods = await getMods();
   <section>
     <h1 class="text-3xl font-black text-sun sm:text-5xl">{ui.tagline}</h1>
     <p class="mt-3 max-w-3xl text-muted sm:text-lg">{ui.intro}</p>
+  </section>
+
+  <section
+    aria-labelledby="community-heading"
+    class="mt-6 flex flex-col gap-4 rounded-lg border border-line bg-panel px-4 py-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:px-5"
+  >
+    <div>
+      <h2 id="community-heading" class="font-bold">{ui.community}</h2>
+      <p class="mt-1 text-sm text-muted tabular-nums">{ui.qq}</p>
+    </div>
+    <div class="grid gap-2 sm:flex sm:flex-wrap">
+      <a href={QQ_GROUPS.mods.joinUrl} class="inline-flex min-h-11 items-center justify-center rounded-full bg-sun px-5 text-sm font-bold text-ink hover:bg-sun/90">
+        {ui.joinQq}
+      </a>
+      <a href={DISCORD_INVITE_URL} class="inline-flex min-h-11 items-center justify-center rounded-full border border-muted px-5 text-sm font-bold hover:border-sun hover:text-sun">
+        {ui.joinDiscord}
+      </a>
+    </div>
   </section>
 
   <Shelf mods={mods} locale={locale} />

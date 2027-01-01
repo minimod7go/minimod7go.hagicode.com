@@ -1,6 +1,7 @@
 ---
 import Footer from '@hagicode/hagilight/Footer';
 import { resolveSiteLinks } from '@hagicode/hagilight-core/links';
+import { DISCORD_INVITE_URL, QQ_GROUPS } from '@hagicode/hagilight-core/qq-group';
 import { hagilightLinks } from '../lib/hagilight';
 import { href, UI, type Locale } from '../lib/site';
 import '../styles/global.css';
@@ -60,6 +61,10 @@ const headerLinks = resolveSiteLinks(hagilightLocale, links).header;
               {label}
             </a>
           ))}
+          <span class="inline-flex items-center gap-x-3 font-semibold">
+            <a href={QQ_GROUPS.mods.joinUrl} class="inline-flex min-h-11 items-center text-sun hover:underline underline-offset-4">{ui.qqGroup}</a>
+            <a href={DISCORD_INVITE_URL} class="inline-flex min-h-11 items-center hover:text-sun hover:underline underline-offset-4">Discord</a>
+          </span>
           <span class="hidden h-4 border-l border-line sm:block" aria-hidden="true"></span>
           {headerLinks.map((link) => (
             <a href={link.href} class="text-muted hover:text-sun">{link.label}</a>
