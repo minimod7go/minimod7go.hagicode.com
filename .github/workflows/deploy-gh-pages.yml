@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    # Daily statistics refresh, 06:17 in Beijing.
+    - cron: '17 22 * * *'
 
 concurrency:
   group: site-deploy-gh-pages-${{ github.ref }}
@@ -30,6 +33,9 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - name: Registry neutrality
         run: pnpm run check:registry && pnpm run test:registry
+      - name: Collect Workshop statistics
+        if: github.event_name != 'pull_request'
+        run: pnpm run sync:stats
       - name: Check, build and verify
         run: pnpm run verify
       - name: Assemble gh-pages payload
