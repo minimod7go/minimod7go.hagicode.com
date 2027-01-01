@@ -4,11 +4,11 @@
   "publishedAt": "2026-12-31",
   "zh": {
     "title": "鼹鼠报复团（Beta）",
-    "summary": "矿道被挖塌的鼹鼠们上门算账了。打退它们的入侵，缴获它们的武器。当前是 Beta 版：美术和音效是占位的，数值还没有调好。"
+    "summary": "矿道被挖塌的鼹鼠们上门算账了。打退它们的入侵，缴获它们的武器。当前是 Beta 版：数值还没有调好。"
   },
   "en": {
     "title": "Mole Revenge Squad (Beta)",
-    "summary": "The moles want revenge for their collapsed tunnels. Beat back their raid and take their weapons. This is a Beta: art and sound are placeholders and the numbers are not tuned."
+    "summary": "The moles want revenge for their collapsed tunnels. Beat back their raid and take their weapons. This is a Beta: the numbers are not tuned."
   },
   "preview": "../../assets/mods/molerevenge/preview.png",
   "screenshots": [
