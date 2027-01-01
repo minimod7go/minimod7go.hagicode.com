@@ -27,6 +27,10 @@ pnpm run sync:mods ../Minimod7go.{DuckyMods,StonlenMods,TerrariaMods,IsaacMods,B
 
 脚本读取各模组的 `workshop/workshop.json`（泰拉瑞亚模组是 `workshop/titles.json`），只收录 Steam 公开接口能查到的公开条目。泰拉瑞亚模组会收录 `workshop/screenshots/` 里的全部图片，同步后要和创意工坊页面核对，别带上废弃的旧图。本仓库是公开的，模组源码仓库不是，所以不要在这里放创意工坊页面上没有的内容。
 
+## 订阅数据
+
+首页按订阅数排序，模组卡片和详情页显示订阅、最爱、浏览三个数。`pnpm run sync:stats` 从 Steam 公开接口（不需要密钥）读取已收录模组的数值，写到 `src/data/stats.json`。部署工作流每天北京时间 06:17 运行一次并重新发布，采集失败时线上保留上一次的页面。每日采集的结果只进发布产物，不提交回仓库；仓库里的 `stats.json` 供本地构建使用。
+
 ## 发布
 
 1. 推送到 `main`。

@@ -49,7 +49,8 @@ web
 
 - 已公开模组的标题、摘要、预览图和游戏截图：`src/content/mods/`、`src/assets/mods/`。
 - 组织头像：`public/avatar.png`。
-- 没有用户评价、订阅量数据或媒体报道，不得编造。
+- 订阅、最爱、浏览数：`src/data/stats.json`，来自 Steam 公开接口。
+- 没有用户评价或媒体报道，不得编造。
 
 ## Product Principles
 
