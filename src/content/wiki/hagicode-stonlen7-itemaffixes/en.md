@@ -139,6 +139,8 @@ Most appear only once the matching upgrade is unlocked, and only on the matching
 There is nothing to set up.
 
 - Hover an item to read its trait.
+- With marketplace requests unlocked, every third day a bounty asks for one item with a troublesome prefix (Dusty, Jinxed, Shy and the like) and pays 150 credits. It takes the cheapest item that fits.
+- To wash an item, hover one of yours and press F6 twice: its prefixes are removed for a quarter of its base price (20 at least). The suffix stays.
 - Use the magnifying glass on it to reveal a hidden origin.
 - Each prefix has its own icon in the item's bottom-left corner and an outline in its own color that follows the item's shape; uncommon and rarer prefixes also animate inside the item.
 - The mark in the bottom-right corner is the suffix: up triangle for gain, down triangle for loss, diamond for a big gain, box for not inspected yet.
