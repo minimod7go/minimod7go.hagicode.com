@@ -173,7 +173,7 @@ game: isaac
 
 ## 使用方法
 
-走到道具底座旁,上方会显示词缀名称和效果。拿起道具后词缀生效,道具移除后失效。换下来的主动道具保留原来的词缀。
+词缀名称和效果显示在 [External Item Descriptions](https://steamcommunity.com/sharedfiles/filedetails/?id=836319872)(EID)的道具描述里,需要另外订阅。也支持联机改版 [EID: Online+](https://steamcommunity.com/sharedfiles/filedetails/?id=3769073098) 和旧版[中文版图鉴](https://steamcommunity.com/sharedfiles/filedetails/?id=1290363695)(只显示中文)。一个都没装时词缀照常生效,但看不到文字。游戏自带的道具描述不支持。拿起道具后词缀生效,道具移除后失效。换下来的主动道具保留原来的词缀。
 
 ## 常见问题
 
